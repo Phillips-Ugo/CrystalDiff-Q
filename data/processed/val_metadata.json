@@ -1,0 +1,4772 @@
+[
+  {
+    "material_id": "mp-1228396",
+    "formula": "Ba2CeZrO6",
+    "formation_energy_per_atom": -3.580357676999999,
+    "band_gap": 2.5683,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1228396.cif",
+    "formation_energy_per_atom_normalized": -1.7331237890786448,
+    "band_gap_normalized": 0.3016844429826622
+  },
+  {
+    "material_id": "mp-9905",
+    "formula": "Ba2Si",
+    "formation_energy_per_atom": -0.290134812500001,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-9905.cif",
+    "formation_energy_per_atom_normalized": 0.7657014704521858,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-985282",
+    "formula": "Ag3Ge",
+    "formation_energy_per_atom": 0.09973090625000201,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-985282.cif",
+    "formation_energy_per_atom_normalized": 1.0617927523981268,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-622106",
+    "formula": "Ba5Pb3",
+    "formation_energy_per_atom": -0.537898847500001,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-622106.cif",
+    "formation_energy_per_atom_normalized": 0.5775321413343038,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183340",
+    "formula": "Ba3Ho",
+    "formation_energy_per_atom": 0.250237113750001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183340.cif",
+    "formation_energy_per_atom_normalized": 1.1760976881138838,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2218040",
+    "formula": "Ba2Mg(VS3)2",
+    "formation_energy_per_atom": -1.6132355781818162,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2218040.cif",
+    "formation_energy_per_atom_normalized": -0.23915374767381564,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1095825",
+    "formula": "Al2FePt",
+    "formation_energy_per_atom": 1.8646470450000001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1095825.cif",
+    "formation_energy_per_atom_normalized": 2.4021934517082992,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228924",
+    "formula": "AlCr3SiMo3",
+    "formation_energy_per_atom": -0.14714088233553102,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1228924.cif",
+    "formation_energy_per_atom_normalized": 0.8743010575834562,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-5792",
+    "formula": "BaCuSn2",
+    "formation_energy_per_atom": -0.451466058749998,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-5792.cif",
+    "formation_energy_per_atom_normalized": 0.6431752435419171,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1097360",
+    "formula": "Ba2SbI",
+    "formation_energy_per_atom": -0.31518955124999903,
+    "band_gap": 0.8340000000000001,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1097360.cif",
+    "formation_energy_per_atom_normalized": 0.7466731502934068,
+    "band_gap_normalized": 0.0979655123807734
+  },
+  {
+    "material_id": "mp-1057",
+    "formula": "Al3Ni2",
+    "formation_energy_per_atom": -0.644216627999999,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1057.cif",
+    "formation_energy_per_atom_normalized": 0.49678698625161843,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1234544",
+    "formula": "Ba2Y2Mg(Fe2O5)2",
+    "formation_energy_per_atom": -2.416536495526317,
+    "band_gap": 1.4061,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1234544.cif",
+    "formation_energy_per_atom_normalized": -0.8492366222786548,
+    "band_gap_normalized": 0.1651670347225485
+  },
+  {
+    "material_id": "mp-1521785",
+    "formula": "BaCaNdSbO6",
+    "formation_energy_per_atom": -2.9827748502499993,
+    "band_gap": 3.4966,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1521785.cif",
+    "formation_energy_per_atom_normalized": -1.2792776140197226,
+    "band_gap_normalized": 0.41072687121176527
+  },
+  {
+    "material_id": "mp-1093549",
+    "formula": "BaHg2Sb",
+    "formation_energy_per_atom": 0.655541586249996,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1093549.cif",
+    "formation_energy_per_atom_normalized": 1.4839142389655888,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-81",
+    "formula": "Au",
+    "formation_energy_per_atom": 0.0,
+    "band_gap": 0.0,
+    "num_atoms": 1,
+    "cif_file": "val_cif\\mp-81.cif",
+    "formation_energy_per_atom_normalized": 0.986050130102759,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-28164",
+    "formula": "Ba4P2O",
+    "formation_energy_per_atom": -1.507804984183673,
+    "band_gap": 1.0411,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-28164.cif",
+    "formation_energy_per_atom_normalized": -0.1590823840429706,
+    "band_gap_normalized": 0.12229243997556735
+  },
+  {
+    "material_id": "mp-1058581",
+    "formula": "Ba",
+    "formation_energy_per_atom": 0.018660005,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-1058581.cif",
+    "formation_energy_per_atom_normalized": 1.0002218424022715,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-985295",
+    "formula": "Ag3P",
+    "formation_energy_per_atom": 0.20542232584686101,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-985295.cif",
+    "formation_energy_per_atom_normalized": 1.1420622052226965,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1095030",
+    "formula": "BC7",
+    "formation_energy_per_atom": 0.261316422005208,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1095030.cif",
+    "formation_energy_per_atom_normalized": 1.184512089346381,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-34460",
+    "formula": "Ag3AuS2",
+    "formation_energy_per_atom": -0.09499693510416701,
+    "band_gap": 1.563399999999999,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-34460.cif",
+    "formation_energy_per_atom_normalized": 0.9139028164427837,
+    "band_gap_normalized": 0.18364422308885014
+  },
+  {
+    "material_id": "mp-642653",
+    "formula": "BaH2O3",
+    "formation_energy_per_atom": -1.4290953329166651,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-642653.cif",
+    "formation_energy_per_atom_normalized": -0.09930477235685435,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228169",
+    "formula": "Ba4NbCo2MoO12",
+    "formation_energy_per_atom": -2.5931028175,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1228169.cif",
+    "formation_energy_per_atom_normalized": -0.9833334307625815,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-10010",
+    "formula": "Al(CoSi)2",
+    "formation_energy_per_atom": -0.47014906999999906,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-10010.cif",
+    "formation_energy_per_atom_normalized": 0.6289860586878097,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1096475",
+    "formula": "Ba2TlPb",
+    "formation_energy_per_atom": 1.058422354166665,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1096475.cif",
+    "formation_energy_per_atom_normalized": 1.7898900591179234,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1026532",
+    "formula": "BaHfMg14",
+    "formation_energy_per_atom": 0.1449704225,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1026532.cif",
+    "formation_energy_per_atom_normalized": 1.096150803688257,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1227965",
+    "formula": "BaBiClO2",
+    "formation_energy_per_atom": -2.317301394000001,
+    "band_gap": 1.5244,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1227965.cif",
+    "formation_energy_per_atom_normalized": -0.7738705487516726,
+    "band_gap_normalized": 0.1790631020062961
+  },
+  {
+    "material_id": "mp-626726",
+    "formula": "BaH4O3",
+    "formation_energy_per_atom": -1.772861973750001,
+    "band_gap": 3.9287,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-626726.cif",
+    "formation_energy_per_atom_normalized": -0.3603851917918896,
+    "band_gap_normalized": 0.46148334351360243
+  },
+  {
+    "material_id": "mp-2227694",
+    "formula": "Ba2YMgMn3O8",
+    "formation_energy_per_atom": -2.548222587252873,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-2227694.cif",
+    "formation_energy_per_atom_normalized": -0.9492482463803608,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-862319",
+    "formula": "Ac2CdSn",
+    "formation_energy_per_atom": -0.5426539487500001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-862319.cif",
+    "formation_energy_per_atom_normalized": 0.5739207850206244,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1045627",
+    "formula": "AlCu7O12",
+    "formation_energy_per_atom": -0.9481102465000001,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1045627.cif",
+    "formation_energy_per_atom_normalized": 0.2659889274601122,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1095503",
+    "formula": "As4INO6",
+    "formation_energy_per_atom": -0.8326120441666671,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1095503.cif",
+    "formation_energy_per_atom_normalized": 0.3537063366772517,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1042199",
+    "formula": "BaAlCuSnO5",
+    "formation_energy_per_atom": -1.9740524677777782,
+    "band_gap": 0.0,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-1042199.cif",
+    "formation_energy_per_atom_normalized": -0.5131833179852335,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1330",
+    "formula": "AlN",
+    "formation_energy_per_atom": -1.507669534374999,
+    "band_gap": 4.417499999999999,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-1330.cif",
+    "formation_energy_per_atom_normalized": -0.15897951398910137,
+    "band_gap_normalized": 0.5189000610816143
+  },
+  {
+    "material_id": "mp-1228929",
+    "formula": "Al2CrB2Mo",
+    "formation_energy_per_atom": -0.37752296648550904,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1228929.cif",
+    "formation_energy_per_atom_normalized": 0.6993327970960903,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1046351",
+    "formula": "Ba2YTlFe2O7",
+    "formation_energy_per_atom": -2.304899101410257,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1046351.cif",
+    "formation_energy_per_atom_normalized": -0.764451380727,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-39886",
+    "formula": "BaCaLaBiO6",
+    "formation_energy_per_atom": -2.6199799065000002,
+    "band_gap": 2.154,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-39886.cif",
+    "formation_energy_per_atom_normalized": -1.0037457710999176,
+    "band_gap_normalized": 0.25301884132876007
+  },
+  {
+    "material_id": "mp-2217717",
+    "formula": "Ba2MgNbVO6",
+    "formation_energy_per_atom": -2.5903513804545453,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217717.cif",
+    "formation_energy_per_atom_normalized": -0.9812437971200177,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1235532",
+    "formula": "Ba2LiY2(Fe2O5)2",
+    "formation_energy_per_atom": -2.430945058596491,
+    "band_gap": 1.7833999999999999,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1235532.cif",
+    "formation_energy_per_atom_normalized": -0.8601794923625528,
+    "band_gap_normalized": 0.20948644458018137
+  },
+  {
+    "material_id": "mp-1183094",
+    "formula": "Ac3V",
+    "formation_energy_per_atom": 0.49425355062500304,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183094.cif",
+    "formation_energy_per_atom_normalized": 1.3614208292247603,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-545548",
+    "formula": "BaHf(PO4)2",
+    "formation_energy_per_atom": -3.350602843273808,
+    "band_gap": 4.9273,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-545548.cif",
+    "formation_energy_per_atom_normalized": -1.5586319064135603,
+    "band_gap_normalized": 0.5787835361556172
+  },
+  {
+    "material_id": "mp-866101",
+    "formula": "AcCrO3",
+    "formation_energy_per_atom": -3.1389721295,
+    "band_gap": 2.0031,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-866101.cif",
+    "formation_energy_per_atom_normalized": -1.3979047474796338,
+    "band_gap_normalized": 0.23529342667856976
+  },
+  {
+    "material_id": "mp-1522152",
+    "formula": "BaEuHfSnO6",
+    "formation_energy_per_atom": -3.169755354000001,
+    "band_gap": 0.4308,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1522152.cif",
+    "formation_energy_per_atom_normalized": -1.421283680189744,
+    "band_gap_normalized": 0.05060376826575201
+  },
+  {
+    "material_id": "mp-1228382",
+    "formula": "Ba2NbCoO6",
+    "formation_energy_per_atom": -2.710650131,
+    "band_gap": 1.534599999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1228382.cif",
+    "formation_energy_per_atom_normalized": -1.0726070782510249,
+    "band_gap_normalized": 0.18026124136634863
+  },
+  {
+    "material_id": "mp-1183252",
+    "formula": "BIr",
+    "formation_energy_per_atom": -0.21504744125000003,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-1183252.cif",
+    "formation_energy_per_atom_normalized": 0.8227280694633701,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2513",
+    "formula": "As2Pt",
+    "formation_energy_per_atom": -0.607378169999999,
+    "band_gap": 0.0785,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-2513.cif",
+    "formation_energy_per_atom_normalized": 0.5247646865970187,
+    "band_gap_normalized": 0.00922097448667951
+  },
+  {
+    "material_id": "mp-22151",
+    "formula": "BaGePt",
+    "formation_energy_per_atom": -0.9001778516666641,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-22151.cif",
+    "formation_energy_per_atom_normalized": 0.3023921390029105,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2232305",
+    "formula": "Ba2YMgNi3O8",
+    "formation_energy_per_atom": -1.778959538999999,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-2232305.cif",
+    "formation_energy_per_atom_normalized": -0.36501610911749993,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1246130",
+    "formula": "Ba3Sc2N4",
+    "formation_energy_per_atom": -1.091269741666667,
+    "band_gap": 1.549399999999999,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1246130.cif",
+    "formation_energy_per_atom_normalized": 0.15726359869168788,
+    "band_gap_normalized": 0.18199971808485635
+  },
+  {
+    "material_id": "mp-1205595",
+    "formula": "Ba2TmMoO6",
+    "formation_energy_per_atom": -3.068558652,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1205595.cif",
+    "formation_energy_per_atom_normalized": -1.3444278301294943,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1521194",
+    "formula": "BaCaGdSbO6",
+    "formation_energy_per_atom": -2.961382866,
+    "band_gap": 3.2399,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1521194.cif",
+    "formation_energy_per_atom_normalized": -1.2630310456877907,
+    "band_gap_normalized": 0.38057369731710755
+  },
+  {
+    "material_id": "mp-1518037",
+    "formula": "BaEuNbSbO6",
+    "formation_energy_per_atom": -2.7964292405,
+    "band_gap": 0.12560000000000002,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1518037.cif",
+    "formation_energy_per_atom_normalized": -1.1377537307381156,
+    "band_gap_normalized": 0.014753559178687219
+  },
+  {
+    "material_id": "mp-2241218",
+    "formula": "Ba2PrMg(CuO2)4",
+    "formation_energy_per_atom": -1.956586576041666,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-2241218.cif",
+    "formation_energy_per_atom_normalized": -0.49991849877759603,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1008525",
+    "formula": "B2CN",
+    "formation_energy_per_atom": -0.40416658255208104,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1008525.cif",
+    "formation_energy_per_atom_normalized": 0.6790977724262617,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183143",
+    "formula": "AlPd3",
+    "formation_energy_per_atom": -0.601624332499998,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183143.cif",
+    "formation_energy_per_atom_normalized": 0.529134553039614,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228661",
+    "formula": "B2MoRu",
+    "formation_energy_per_atom": -0.318725784791674,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1228661.cif",
+    "formation_energy_per_atom_normalized": 0.7439874873272659,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1096576",
+    "formula": "Al2CuTc",
+    "formation_energy_per_atom": 2.236729170475644,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1096576.cif",
+    "formation_energy_per_atom_normalized": 2.6847786296882568,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1206036",
+    "formula": "Ba2TmPaO6",
+    "formation_energy_per_atom": -3.77579143,
+    "band_gap": 3.4494,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1206036.cif",
+    "formation_energy_per_atom_normalized": -1.8815498436874187,
+    "band_gap_normalized": 0.4051825400554433
+  },
+  {
+    "material_id": "mp-15621",
+    "formula": "AlSb",
+    "formation_energy_per_atom": -0.13597348687499802,
+    "band_gap": 0.7752999999999991,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-15621.cif",
+    "formation_energy_per_atom_normalized": 0.8827823583977675,
+    "band_gap_normalized": 0.09107033782831357
+  },
+  {
+    "material_id": "mp-1247370",
+    "formula": "Ba2MnN2",
+    "formation_energy_per_atom": -0.5494910735862071,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1247370.cif",
+    "formation_energy_per_atom_normalized": 0.568728194443367,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1227869",
+    "formula": "BaLaMnSbO6",
+    "formation_energy_per_atom": -2.764941370293103,
+    "band_gap": 1.511099999999999,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1227869.cif",
+    "formation_energy_per_atom_normalized": -1.1138396408171036,
+    "band_gap_normalized": 0.17750082225250188
+  },
+  {
+    "material_id": "mp-2231603",
+    "formula": "Ba2Nd4Mg(CuO5)2",
+    "formation_energy_per_atom": -2.72957244868421,
+    "band_gap": 0.5174000000000001,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-2231603.cif",
+    "formation_energy_per_atom_normalized": -1.0869780091409469,
+    "band_gap_normalized": 0.060776206361885084
+  },
+  {
+    "material_id": "mp-734251",
+    "formula": "AlO2",
+    "formation_energy_per_atom": -2.420181035,
+    "band_gap": 1.0972,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-734251.cif",
+    "formation_energy_per_atom_normalized": -0.8520045403411234,
+    "band_gap_normalized": 0.1288822064558568
+  },
+  {
+    "material_id": "mp-1345463",
+    "formula": "AlCrO3",
+    "formation_energy_per_atom": -2.7202839275,
+    "band_gap": 1.802899999999999,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1345463.cif",
+    "formation_energy_per_atom_normalized": -1.0799236568023196,
+    "band_gap_normalized": 0.21177700512145833
+  },
+  {
+    "material_id": "mp-562550",
+    "formula": "AgCSN",
+    "formation_energy_per_atom": 0.110425484358263,
+    "band_gap": 2.279699999999999,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-562550.cif",
+    "formation_energy_per_atom_normalized": 1.0699149626609288,
+    "band_gap_normalized": 0.2677841469717614
+  },
+  {
+    "material_id": "mp-985290",
+    "formula": "BaCe",
+    "formation_energy_per_atom": 0.42031207000000104,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-985290.cif",
+    "formation_energy_per_atom_normalized": 1.3052644996622818,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1416557",
+    "formula": "AlNiO3",
+    "formation_energy_per_atom": -0.8944861109999991,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1416557.cif",
+    "formation_energy_per_atom_normalized": 0.3067148447691421,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1235355",
+    "formula": "Ba2LiLaIrO6",
+    "formation_energy_per_atom": -2.523069196212121,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-1235355.cif",
+    "formation_energy_per_atom_normalized": -0.9301450027752988,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-570325",
+    "formula": "AuSe",
+    "formation_energy_per_atom": -0.136406840781248,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-570325.cif",
+    "formation_energy_per_atom_normalized": 0.8824532391460179,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1046475",
+    "formula": "Ba2Ca2Tl2Fe3O10",
+    "formation_energy_per_atom": -2.071741096666667,
+    "band_gap": 0.0,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1046475.cif",
+    "formation_energy_per_atom_normalized": -0.5873748920789794,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1079201",
+    "formula": "BC2N",
+    "formation_energy_per_atom": 0.180655174687499,
+    "band_gap": 0.7324,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1079201.cif",
+    "formation_energy_per_atom_normalized": 1.1232522991852107,
+    "band_gap_normalized": 0.08603110463750412
+  },
+  {
+    "material_id": "mp-1104860",
+    "formula": "Al2ZnSe4",
+    "formation_energy_per_atom": -1.069769712767857,
+    "band_gap": 1.378899999999999,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1104860.cif",
+    "formation_energy_per_atom_normalized": 0.17359222368322133,
+    "band_gap_normalized": 0.16197199642907473
+  },
+  {
+    "material_id": "mp-1013549",
+    "formula": "Ba3BiN",
+    "formation_energy_per_atom": -0.7924901430000001,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1013549.cif",
+    "formation_energy_per_atom_normalized": 0.3841777133056865,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228350",
+    "formula": "Ba2ScCuO4",
+    "formation_energy_per_atom": -2.879962554375,
+    "band_gap": 2.0282,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1228350.cif",
+    "formation_energy_per_atom_normalized": -1.201194769026228,
+    "band_gap_normalized": 0.23824178922144437
+  },
+  {
+    "material_id": "mp-1520435",
+    "formula": "Ba2SmFeO6",
+    "formation_energy_per_atom": -2.639739194500001,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1520435.cif",
+    "formation_energy_per_atom_normalized": -1.018752355759419,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-33615",
+    "formula": "Ba(LaS2)2",
+    "formation_energy_per_atom": -2.433655062142855,
+    "band_gap": 2.068399999999999,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-33615.cif",
+    "formation_energy_per_atom_normalized": -0.862237658509332,
+    "band_gap_normalized": 0.24296386787576932
+  },
+  {
+    "material_id": "mp-1183330",
+    "formula": "Ba3Sr",
+    "formation_energy_per_atom": 0.0023644074999990003,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183330.cif",
+    "formation_energy_per_atom_normalized": 0.9878458264516505,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2232472",
+    "formula": "Ba2LaMgTa(CuO4)2",
+    "formation_energy_per_atom": -2.5709205971555553,
+    "band_gap": 0.6784999999999991,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-2232472.cif",
+    "formation_energy_per_atom_normalized": -0.9664867018959031,
+    "band_gap_normalized": 0.07969976037212789
+  },
+  {
+    "material_id": "mp-1214770",
+    "formula": "AuBr4N",
+    "formation_energy_per_atom": 0.446550651666666,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1214770.cif",
+    "formation_energy_per_atom_normalized": 1.325191912893266,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-690667",
+    "formula": "Ag7NO8",
+    "formation_energy_per_atom": 0.457978192708334,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-690667.cif",
+    "formation_energy_per_atom_normalized": 1.3338707864484118,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228524",
+    "formula": "Al2Te3",
+    "formation_energy_per_atom": -0.544076061000001,
+    "band_gap": 1.3221999999999992,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1228524.cif",
+    "formation_energy_per_atom_normalized": 0.5728407335595114,
+    "band_gap_normalized": 0.15531175116289989
+  },
+  {
+    "material_id": "mp-28670",
+    "formula": "Ba2Bi2O5",
+    "formation_energy_per_atom": -2.288425597777783,
+    "band_gap": 2.012899999999999,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-28670.cif",
+    "formation_energy_per_atom_normalized": -0.7519402504221372,
+    "band_gap_normalized": 0.23644458018136527
+  },
+  {
+    "material_id": "mp-1229087",
+    "formula": "AgBiSe2",
+    "formation_energy_per_atom": -0.21281629744791802,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1229087.cif",
+    "formation_energy_per_atom_normalized": 0.8244225560437299,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1384488",
+    "formula": "AlVO3",
+    "formation_energy_per_atom": -2.652946337,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1384488.cif",
+    "formation_energy_per_atom_normalized": -1.0287827830722007,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1236494",
+    "formula": "BaLiYCu2O5",
+    "formation_energy_per_atom": -2.123262977833333,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1236494.cif",
+    "formation_energy_per_atom_normalized": -0.6265042104807514,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-3748",
+    "formula": "AlCuO2",
+    "formation_energy_per_atom": -2.417254424999987,
+    "band_gap": 1.7978,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-3748.cif",
+    "formation_energy_per_atom_normalized": -0.8497818681106999,
+    "band_gap_normalized": 0.21117793544143215
+  },
+  {
+    "material_id": "mp-1026533",
+    "formula": "BaMg14Cd",
+    "formation_energy_per_atom": 0.07684034000000001,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1026533.cif",
+    "formation_energy_per_atom_normalized": 1.0444080561310058,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-865213",
+    "formula": "Ba8Bi4H2O",
+    "formation_energy_per_atom": -1.149139399166667,
+    "band_gap": 0.5652,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-865213.cif",
+    "formation_energy_per_atom_normalized": 0.11331333517561056,
+    "band_gap_normalized": 0.06639101630409247
+  },
+  {
+    "material_id": "mp-1519061",
+    "formula": "BaCaZrNbO6",
+    "formation_energy_per_atom": -3.313915328,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1519061.cif",
+    "formation_energy_per_atom_normalized": -1.5307688425266877,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1076863",
+    "formula": "Ba2Fe2O5",
+    "formation_energy_per_atom": -2.262892478888888,
+    "band_gap": 0.8776,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1076863.cif",
+    "formation_energy_per_atom_normalized": -0.732548614942797,
+    "band_gap_normalized": 0.10308697082178266
+  },
+  {
+    "material_id": "mp-1207161",
+    "formula": "Ba2LaPuO6",
+    "formation_energy_per_atom": -3.353361090374999,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1207161.cif",
+    "formation_energy_per_atom_normalized": -1.5607267120885344,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228668",
+    "formula": "Ba2(CuO2)3",
+    "formation_energy_per_atom": -1.6656739209090912,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-1228668.cif",
+    "formation_energy_per_atom_normalized": -0.27897909105363633,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183194",
+    "formula": "BTeO3",
+    "formation_energy_per_atom": -0.822164432166666,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1183194.cif",
+    "formation_energy_per_atom_normalized": 0.36164098361228464,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1235553",
+    "formula": "Ba2LiEu(CuO2)4",
+    "formation_energy_per_atom": -1.951919222395833,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1235553.cif",
+    "formation_energy_per_atom_normalized": -0.4963737841288686,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1008555",
+    "formula": "AlCu3",
+    "formation_energy_per_atom": -0.19345201249999902,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1008555.cif",
+    "formation_energy_per_atom_normalized": 0.8391291477712073,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-726154",
+    "formula": "BaC2(N3O2)2",
+    "formation_energy_per_atom": -0.791461885384616,
+    "band_gap": 0.6832,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-726154.cif",
+    "formation_energy_per_atom_normalized": 0.38495864402328306,
+    "band_gap_normalized": 0.08025184419489735
+  },
+  {
+    "material_id": "mp-1096126",
+    "formula": "AlTc2Ge",
+    "formation_energy_per_atom": 2.849030440196433,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1096126.cif",
+    "formation_energy_per_atom_normalized": 3.1498030192910025,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-756202",
+    "formula": "Ba2SrI6",
+    "formation_energy_per_atom": -2.002104132777777,
+    "band_gap": 3.7893,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-756202.cif",
+    "formation_energy_per_atom_normalized": -0.5344877134504161,
+    "band_gap_normalized": 0.44510877225954987
+  },
+  {
+    "material_id": "mp-1228758",
+    "formula": "AsPRh4",
+    "formation_energy_per_atom": -0.594901103690472,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1228758.cif",
+    "formation_energy_per_atom_normalized": 0.5342406430118513,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1147720",
+    "formula": "BaCuS2",
+    "formation_energy_per_atom": -1.253536136249999,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1147720.cif",
+    "formation_energy_per_atom_normalized": 0.034027154761788504,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-862691",
+    "formula": "Al2FeCo",
+    "formation_energy_per_atom": -0.46805296249999906,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-862691.cif",
+    "formation_energy_per_atom_normalized": 0.6305779892601139,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1047301",
+    "formula": "AlV(WO4)2",
+    "formation_energy_per_atom": -2.331046078333333,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1047301.cif",
+    "formation_energy_per_atom_normalized": -0.784309222911706,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1517283",
+    "formula": "BaCaDyFeO6",
+    "formation_energy_per_atom": -2.626445923166666,
+    "band_gap": 0.1723,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1517283.cif",
+    "formation_energy_per_atom_normalized": -1.0086565161894199,
+    "band_gap_normalized": 0.02023915801343796
+  },
+  {
+    "material_id": "mp-1206763",
+    "formula": "Ba2ScUO6",
+    "formation_energy_per_atom": -3.675757855499999,
+    "band_gap": 0.8326000000000001,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1206763.cif",
+    "formation_energy_per_atom_normalized": -1.8055773539637634,
+    "band_gap_normalized": 0.09780106188037403
+  },
+  {
+    "material_id": "mp-1087236",
+    "formula": "Ba2AsSe4O3",
+    "formation_energy_per_atom": -1.0408220681874991,
+    "band_gap": 0.125799999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1087236.cif",
+    "formation_energy_per_atom_normalized": 0.19557708867877577,
+    "band_gap_normalized": 0.01477705210731558
+  },
+  {
+    "material_id": "mp-947",
+    "formula": "Au2S",
+    "formation_energy_per_atom": -0.118341825937501,
+    "band_gap": 1.9091,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-947.cif",
+    "formation_energy_per_atom_normalized": 0.8961730743256977,
+    "band_gap_normalized": 0.22425175022318283
+  },
+  {
+    "material_id": "mp-2227473",
+    "formula": "Ba2Mg(CoO3)2",
+    "formation_energy_per_atom": -2.108117575909089,
+    "band_gap": 1.049799999999999,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2227473.cif",
+    "formation_energy_per_atom_normalized": -0.6150017334593965,
+    "band_gap_normalized": 0.12331438237090624
+  },
+  {
+    "material_id": "mp-10901",
+    "formula": "Al3Pd2",
+    "formation_energy_per_atom": -0.812340915999999,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-10901.cif",
+    "formation_energy_per_atom_normalized": 0.3691016485415606,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-3530",
+    "formula": "Au(OF3)2",
+    "formation_energy_per_atom": -0.947851747777778,
+    "band_gap": 0.0,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-3530.cif",
+    "formation_energy_per_atom_normalized": 0.2661852494611579,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-755610",
+    "formula": "Ba6HfO8",
+    "formation_energy_per_atom": -3.092502083333333,
+    "band_gap": 2.5859,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-755610.cif",
+    "formation_energy_per_atom_normalized": -1.3626121457456546,
+    "band_gap_normalized": 0.3037518207019687
+  },
+  {
+    "material_id": "mp-12073",
+    "formula": "Ba(BIr)2",
+    "formation_energy_per_atom": -0.5000045856666671,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-12073.cif",
+    "formation_energy_per_atom_normalized": 0.6063116929209407,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228856",
+    "formula": "AlPPd4",
+    "formation_energy_per_atom": -0.66189478299602,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1228856.cif",
+    "formation_energy_per_atom_normalized": 0.48336095948529134,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1520731",
+    "formula": "Ba2GdBiO6",
+    "formation_energy_per_atom": -2.7913208970000003,
+    "band_gap": 1.6632,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1520731.cif",
+    "formation_energy_per_atom_normalized": -1.1338740975649688,
+    "band_gap_normalized": 0.1953671944744632
+  },
+  {
+    "material_id": "mp-1207068",
+    "formula": "BaDyFeCuO5",
+    "formation_energy_per_atom": -2.480258880740739,
+    "band_gap": 0.0,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-1207068.cif",
+    "formation_energy_per_atom_normalized": -0.897631856379476,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2240372",
+    "formula": "BaEuMgFe2O5",
+    "formation_energy_per_atom": -1.945818655500001,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-2240372.cif",
+    "formation_energy_per_atom_normalized": -0.4917405871435698,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1048511",
+    "formula": "Ba2Mn3O7",
+    "formation_energy_per_atom": -2.118694144899425,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1048511.cif",
+    "formation_energy_per_atom_normalized": -0.6230343193481456,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1522153",
+    "formula": "BaCe2EuO6",
+    "formation_energy_per_atom": -3.5296885435,
+    "band_gap": 0.07439999999999901,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1522153.cif",
+    "formation_energy_per_atom_normalized": -1.6946421068696869,
+    "band_gap_normalized": 0.008739369449795496
+  },
+  {
+    "material_id": "mp-559470",
+    "formula": "AgPbBrO",
+    "formation_energy_per_atom": -1.007267071666665,
+    "band_gap": 0.18829999999999902,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-559470.cif",
+    "formation_energy_per_atom_normalized": 0.2210610988333498,
+    "band_gap_normalized": 0.022118592303716468
+  },
+  {
+    "material_id": "mp-1183204",
+    "formula": "Ba2CdHg",
+    "formation_energy_per_atom": -0.41170774062500104,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183204.cif",
+    "formation_energy_per_atom_normalized": 0.6733704897907764,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1182869",
+    "formula": "AlO2",
+    "formation_energy_per_atom": -2.626357823333332,
+    "band_gap": 0.13690000000000002,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1182869.cif",
+    "formation_energy_per_atom_normalized": -1.0085896070170135,
+    "band_gap_normalized": 0.0160809096461965
+  },
+  {
+    "material_id": "mp-1095514",
+    "formula": "BC5",
+    "formation_energy_per_atom": 0.27647339184027603,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1095514.cif",
+    "formation_energy_per_atom_normalized": 1.1960233518479169,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-605790",
+    "formula": "Ba",
+    "formation_energy_per_atom": 0.17547373,
+    "band_gap": 0.0,
+    "num_atoms": 1,
+    "cif_file": "val_cif\\mp-605790.cif",
+    "formation_energy_per_atom_normalized": 1.1193171478598454,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-23218",
+    "formula": "AsI3",
+    "formation_energy_per_atom": -0.47864313937499803,
+    "band_gap": 2.2375,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-23218.cif",
+    "formation_energy_per_atom_normalized": 0.622535068592438,
+    "band_gap_normalized": 0.2628271390311516
+  },
+  {
+    "material_id": "mp-28512",
+    "formula": "Ba(ClO3)2",
+    "formation_energy_per_atom": -1.250104899999999,
+    "band_gap": 5.2826,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-28512.cif",
+    "formation_energy_per_atom_normalized": 0.03663307544437447,
+    "band_gap_normalized": 0.620518723864117
+  },
+  {
+    "material_id": "mp-1095779",
+    "formula": "AlGaNi2",
+    "formation_energy_per_atom": 1.811484961309522,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1095779.cif",
+    "formation_energy_per_atom_normalized": 2.3618184488450065,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1521580",
+    "formula": "BaCaNb4O12",
+    "formation_energy_per_atom": -3.122153541666666,
+    "band_gap": 1.3465,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1521580.cif",
+    "formation_energy_per_atom_normalized": -1.3851315361081424,
+    "band_gap_normalized": 0.15816614199126064
+  },
+  {
+    "material_id": "mp-1232311",
+    "formula": "AcCuO2F",
+    "formation_energy_per_atom": -2.6348991565,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1232311.cif",
+    "formation_energy_per_atom_normalized": -1.0150764925399438,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-569396",
+    "formula": "BaLi2(MgGe)2",
+    "formation_energy_per_atom": -0.42101846523809505,
+    "band_gap": 0.0,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-569396.cif",
+    "formation_energy_per_atom_normalized": 0.6662992746160347,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1013716",
+    "formula": "Ba3BiAs",
+    "formation_energy_per_atom": -0.30899205749999903,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1013716.cif",
+    "formation_energy_per_atom_normalized": 0.7513799603078214,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183097",
+    "formula": "Ac3Mo",
+    "formation_energy_per_atom": 0.6916704356249991,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183097.cif",
+    "formation_energy_per_atom_normalized": 1.5113530129131287,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1247401",
+    "formula": "Ba3(OsN2)2",
+    "formation_energy_per_atom": -0.23631836722222202,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1247401.cif",
+    "formation_energy_per_atom_normalized": 0.8065734412506469,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1277332",
+    "formula": "Ba2NbVO6",
+    "formation_energy_per_atom": -3.094641198,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1277332.cif",
+    "formation_energy_per_atom_normalized": -1.364236738966914,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1417649",
+    "formula": "AlWO3",
+    "formation_energy_per_atom": -1.451336168999998,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1417649.cif",
+    "formation_energy_per_atom_normalized": -0.1161960181134127,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1246088",
+    "formula": "Ba3TiN3",
+    "formation_energy_per_atom": -0.9300160726190481,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1246088.cif",
+    "formation_energy_per_atom_normalized": 0.27973090805112516,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1045438",
+    "formula": "Al(FeS2)2",
+    "formation_energy_per_atom": -0.7613324928571421,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1045438.cif",
+    "formation_energy_per_atom_normalized": 0.4078410110247089,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1079666",
+    "formula": "Ba2CdAs2",
+    "formation_energy_per_atom": -0.9307027879999971,
+    "band_gap": 0.39029999999999904,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1079666.cif",
+    "formation_energy_per_atom_normalized": 0.27920936838323873,
+    "band_gap_normalized": 0.045846450218484124
+  },
+  {
+    "material_id": "mp-1048319",
+    "formula": "Ba2Mn3AlO7",
+    "formation_energy_per_atom": -2.272259519907161,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1048319.cif",
+    "formation_energy_per_atom_normalized": -0.7396626007326559,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228861",
+    "formula": "AlNi6Pd",
+    "formation_energy_per_atom": -0.18249495750000103,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1228861.cif",
+    "formation_energy_per_atom_normalized": 0.8474507013350947,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1346",
+    "formula": "B6O",
+    "formation_energy_per_atom": -0.8052726050000011,
+    "band_gap": 1.856399999999999,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1346.cif",
+    "formation_energy_per_atom_normalized": 0.37446981805359714,
+    "band_gap_normalized": 0.21806136352957747
+  },
+  {
+    "material_id": "mp-1215085",
+    "formula": "Ba3MnF12",
+    "formation_energy_per_atom": -2.89067798049569,
+    "band_gap": 0.057099999999999006,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1215085.cif",
+    "formation_energy_per_atom_normalized": -1.2093328127271326,
+    "band_gap_normalized": 0.00670723112343173
+  },
+  {
+    "material_id": "mp-985587",
+    "formula": "Al2O3",
+    "formation_energy_per_atom": -3.216492775666667,
+    "band_gap": 4.8054000000000014,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-985587.cif",
+    "formation_energy_per_atom_normalized": -1.4567793455703795,
+    "band_gap_normalized": 0.5644645961565571
+  },
+  {
+    "material_id": "mp-1521621",
+    "formula": "BaGdNbSnO6",
+    "formation_energy_per_atom": -2.9791707725,
+    "band_gap": 1.6839,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1521621.cif",
+    "formation_energy_per_atom_normalized": -1.2765404254188586,
+    "band_gap_normalized": 0.19779871258751117
+  },
+  {
+    "material_id": "mp-998419",
+    "formula": "BaHfS3",
+    "formation_energy_per_atom": -2.132271587999999,
+    "band_gap": 0.866499999999999,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-998419.cif",
+    "formation_energy_per_atom_normalized": -0.6333459788243535,
+    "band_gap_normalized": 0.10178311328290174
+  },
+  {
+    "material_id": "mp-1147581",
+    "formula": "Ba2Cu(SCl)2",
+    "formation_energy_per_atom": -2.017293339285714,
+    "band_gap": 0.0,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-1147581.cif",
+    "formation_energy_per_atom_normalized": -0.5460234587349628,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1376903",
+    "formula": "AlNiO3",
+    "formation_energy_per_atom": -2.013076565499999,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1376903.cif",
+    "formation_energy_per_atom_normalized": -0.5428209459316019,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-546846",
+    "formula": "BaBi4(IO2)2",
+    "formation_energy_per_atom": -1.3329357481818191,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-546846.cif",
+    "formation_energy_per_atom_normalized": -0.026274461287654562,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-27869",
+    "formula": "Ba2PCl",
+    "formation_energy_per_atom": -1.8174280386607151,
+    "band_gap": 1.2602,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-27869.cif",
+    "formation_energy_per_atom_normalized": -0.39423177705464996,
+    "band_gap_normalized": 0.14802894328807029
+  },
+  {
+    "material_id": "mp-1046893",
+    "formula": "BaMg(BiO2)4",
+    "formation_energy_per_atom": -1.846464721785714,
+    "band_gap": 0.618599999999999,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1046893.cif",
+    "formation_energy_per_atom_normalized": -0.4162842641456015,
+    "band_gap_normalized": 0.07266362824789728
+  },
+  {
+    "material_id": "mp-1093672",
+    "formula": "Ba2CdIn",
+    "formation_energy_per_atom": 1.093061640833334,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1093672.cif",
+    "formation_energy_per_atom_normalized": 1.8161975550108975,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1205875",
+    "formula": "Ba2InReO6",
+    "formation_energy_per_atom": -2.490053615916666,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1205875.cif",
+    "formation_energy_per_atom_normalized": -0.9050706630123334,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1516643",
+    "formula": "BaCaEuBiO6",
+    "formation_energy_per_atom": -2.465123670500001,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1516643.cif",
+    "formation_energy_per_atom_normalized": -0.886137119635066,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1093728",
+    "formula": "Ba2LiIn",
+    "formation_energy_per_atom": 1.1773597125,
+    "band_gap": 0.023399999999999,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1093728.cif",
+    "formation_energy_per_atom_normalized": 1.8802194038294626,
+    "band_gap_normalized": 0.002748672649532374
+  },
+  {
+    "material_id": "mp-10615",
+    "formula": "BaLiP",
+    "formation_energy_per_atom": -0.8761173826587291,
+    "band_gap": 0.698199999999999,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-10615.cif",
+    "formation_energy_per_atom_normalized": 0.3206653412111516,
+    "band_gap_normalized": 0.08201381384203345
+  },
+  {
+    "material_id": "mp-754128",
+    "formula": "Ba3Hf2O7",
+    "formation_energy_per_atom": -3.6430178729166682,
+    "band_gap": 3.5653,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-754128.cif",
+    "formation_energy_per_atom_normalized": -1.7807123223701486,
+    "band_gap_normalized": 0.41879669219564913
+  },
+  {
+    "material_id": "mp-1183261",
+    "formula": "Ag3Ru",
+    "formation_energy_per_atom": 0.5244341787499991,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183261.cif",
+    "formation_energy_per_atom_normalized": 1.3843421081207743,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1080448",
+    "formula": "AlPt3",
+    "formation_energy_per_atom": -0.750710777499989,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1080448.cif",
+    "formation_energy_per_atom_normalized": 0.41590788422055663,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183193",
+    "formula": "Ag3As",
+    "formation_energy_per_atom": 0.0883969775,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183193.cif",
+    "formation_energy_per_atom_normalized": 1.0531849745616149,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183351",
+    "formula": "Ba3Nd",
+    "formation_energy_per_atom": 0.18107107062500002,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183351.cif",
+    "formation_energy_per_atom_normalized": 1.123568159635023,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1246810",
+    "formula": "Ba3MoN3",
+    "formation_energy_per_atom": -0.8509438249999991,
+    "band_gap": 0.2958,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1246810.cif",
+    "formation_energy_per_atom_normalized": 0.33978390075573417,
+    "band_gap_normalized": 0.034746041441526106
+  },
+  {
+    "material_id": "mp-1105968",
+    "formula": "BH6N",
+    "formation_energy_per_atom": -0.30631064765625005,
+    "band_gap": 6.0173,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1105968.cif",
+    "formation_energy_per_atom_normalized": 0.7534164103978772,
+    "band_gap_normalized": 0.7068199971808485
+  },
+  {
+    "material_id": "mp-25470",
+    "formula": "AlCl3",
+    "formation_energy_per_atom": -0.7835284556249991,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-25470.cif",
+    "formation_energy_per_atom_normalized": 0.390983845200972,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-24565",
+    "formula": "BaHClO",
+    "formation_energy_per_atom": -2.4067877540625,
+    "band_gap": 4.8576,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-24565.cif",
+    "formation_energy_per_atom_normalized": -0.8418327464861487,
+    "band_gap_normalized": 0.5705962505285909
+  },
+  {
+    "material_id": "mp-33985",
+    "formula": "Ba(InTe2)2",
+    "formation_energy_per_atom": -1.004289992142856,
+    "band_gap": 0.8637,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-33985.cif",
+    "formation_energy_per_atom_normalized": 0.22332210114841824,
+    "band_gap_normalized": 0.10145421228210309
+  },
+  {
+    "material_id": "mp-2913337",
+    "formula": "BaCuO2",
+    "formation_energy_per_atom": -1.8869188000000001,
+    "band_gap": 0.28349999999999903,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-2913337.cif",
+    "formation_energy_per_atom_normalized": -0.44700791924616745,
+    "band_gap_normalized": 0.033301226330874296
+  },
+  {
+    "material_id": "mp-1183314",
+    "formula": "Ba3Ca",
+    "formation_energy_per_atom": 0.040354355000001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183314.cif",
+    "formation_energy_per_atom_normalized": 1.0166980484228454,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183346",
+    "formula": "BaCa3",
+    "formation_energy_per_atom": 0.037178258750000005,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183346.cif",
+    "formation_energy_per_atom_normalized": 1.014285898892844,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-5663",
+    "formula": "BaCeO3",
+    "formation_energy_per_atom": -3.5495028570000002,
+    "band_gap": 2.299,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-5663.cif",
+    "formation_energy_per_atom_normalized": -1.7096904817406664,
+    "band_gap_normalized": 0.2700512145844101
+  },
+  {
+    "material_id": "mp-1214825",
+    "formula": "AlSe2NO8",
+    "formation_energy_per_atom": -0.8470537266406241,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1214825.cif",
+    "formation_energy_per_atom_normalized": 0.3427383134027762,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-19011",
+    "formula": "Ba2NiTeO6",
+    "formation_energy_per_atom": -2.277184675666666,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-19011.cif",
+    "formation_energy_per_atom_normalized": -0.7434031083291966,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-768539",
+    "formula": "AlTlO3",
+    "formation_energy_per_atom": -2.188174606166668,
+    "band_gap": 1.208199999999999,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-768539.cif",
+    "formation_energy_per_atom_normalized": -0.6758026389448866,
+    "band_gap_normalized": 0.14192078184466467
+  },
+  {
+    "material_id": "mp-1031868",
+    "formula": "BaCaMg6O8",
+    "formation_energy_per_atom": -2.701232804999999,
+    "band_gap": 4.128299999999999,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1031868.cif",
+    "formation_energy_per_atom_normalized": -1.0654549025306683,
+    "band_gap_normalized": 0.48492928628482823
+  },
+  {
+    "material_id": "mp-2233355",
+    "formula": "Ba3MgNb2ZnO9",
+    "formation_energy_per_atom": -2.761260565625001,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-2233355.cif",
+    "formation_energy_per_atom_normalized": -1.1110441804307294,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2501",
+    "formula": "BMo2",
+    "formation_energy_per_atom": -0.32216311416666804,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-2501.cif",
+    "formation_energy_per_atom_normalized": 0.7413769390995951,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1044463",
+    "formula": "BaCa(CoO2)4",
+    "formation_energy_per_atom": -1.706187512857142,
+    "band_gap": 0.043800000000000006,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1044463.cif",
+    "formation_energy_per_atom_normalized": -0.3097479450441695,
+    "band_gap_normalized": 0.00514495136963774
+  },
+  {
+    "material_id": "mp-1521094",
+    "formula": "Ba2CeSnO6",
+    "formation_energy_per_atom": -3.1156891165,
+    "band_gap": 2.144399999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1521094.cif",
+    "formation_energy_per_atom_normalized": -1.3802219997149998,
+    "band_gap_normalized": 0.25189118075459277
+  },
+  {
+    "material_id": "mp-1214926",
+    "formula": "Ag2SnHgS4",
+    "formation_energy_per_atom": -0.469528931979166,
+    "band_gap": 0.015699999999999003,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1214926.cif",
+    "formation_energy_per_atom_normalized": 0.6294570348540666,
+    "band_gap_normalized": 0.0018441948973357848
+  },
+  {
+    "material_id": "mp-1229178",
+    "formula": "AlCoNF6",
+    "formation_energy_per_atom": -2.074714915,
+    "band_gap": 0.214099999999999,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1229178.cif",
+    "formation_energy_per_atom_normalized": -0.5896334176180139,
+    "band_gap_normalized": 0.025149180096790753
+  },
+  {
+    "material_id": "mp-1519551",
+    "formula": "BaDySnSbO6",
+    "formation_energy_per_atom": -2.615478972666666,
+    "band_gap": 2.6502,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1519551.cif",
+    "formation_energy_per_atom_normalized": -1.0003274472910462,
+    "band_gap_normalized": 0.31130479725602594
+  },
+  {
+    "material_id": "mp-1183349",
+    "formula": "Ba3Tm",
+    "formation_energy_per_atom": 0.23786699499999803,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183349.cif",
+    "formation_energy_per_atom_normalized": 1.166702955152352,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228824",
+    "formula": "AlZnGaS4",
+    "formation_energy_per_atom": -1.028982239107138,
+    "band_gap": 2.7802000000000002,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-1228824.cif",
+    "formation_energy_per_atom_normalized": 0.20456908259315465,
+    "band_gap_normalized": 0.32657520086453984
+  },
+  {
+    "material_id": "mp-14292",
+    "formula": "Ba2NdSbO6",
+    "formation_energy_per_atom": -3.00894608975,
+    "band_gap": 3.6649000000000003,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-14292.cif",
+    "formation_energy_per_atom_normalized": -1.2991538829015181,
+    "band_gap_normalized": 0.4304961706526336
+  },
+  {
+    "material_id": "mp-1228677",
+    "formula": "AuCl",
+    "formation_energy_per_atom": -0.00806939125,
+    "band_gap": 1.296,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-1228677.cif",
+    "formation_energy_per_atom_normalized": 0.9799216702643396,
+    "band_gap_normalized": 0.15223417751256874
+  },
+  {
+    "material_id": "mp-1045607",
+    "formula": "AlCu3(AgO3)4",
+    "formation_energy_per_atom": -0.5767818933333331,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1045607.cif",
+    "formation_energy_per_atom_normalized": 0.5480016380531558,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-676861",
+    "formula": "AlSbO4",
+    "formation_energy_per_atom": -2.5433669,
+    "band_gap": 1.6178,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-676861.cif",
+    "formation_energy_per_atom_normalized": -0.9455604980242309,
+    "band_gap_normalized": 0.19003429967579757
+  },
+  {
+    "material_id": "mp-1391",
+    "formula": "Ag2F",
+    "formation_energy_per_atom": -0.8383200133333321,
+    "band_gap": 0.0,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-1391.cif",
+    "formation_energy_per_atom_normalized": 0.3493713058536017,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1245965",
+    "formula": "Ba3ReN3",
+    "formation_energy_per_atom": -0.7830578210714301,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1245965.cif",
+    "formation_energy_per_atom_normalized": 0.391341277982549,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-961668",
+    "formula": "AlVPt",
+    "formation_energy_per_atom": -0.13764821000000002,
+    "band_gap": 0.0,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-961668.cif",
+    "formation_energy_per_atom_normalized": 0.881510456578402,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-28246",
+    "formula": "AgTe3",
+    "formation_energy_per_atom": -0.017118973749997,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-28246.cif",
+    "formation_energy_per_atom_normalized": 0.9730487846664709,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1105589",
+    "formula": "Al2Si2H4O9",
+    "formation_energy_per_atom": -2.5936799323529423,
+    "band_gap": 4.506500000000001,
+    "num_atoms": 17,
+    "cif_file": "val_cif\\mp-1105589.cif",
+    "formation_energy_per_atom_normalized": -0.9837717321274349,
+    "band_gap_normalized": 0.5293544143212894
+  },
+  {
+    "material_id": "mp-1522613",
+    "formula": "BaEuCrSnO6",
+    "formation_energy_per_atom": -2.568088292999999,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1522613.cif",
+    "formation_energy_per_atom_normalized": -0.9643356521165884,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228631",
+    "formula": "B4OsW",
+    "formation_energy_per_atom": -0.291843026666668,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1228631.cif",
+    "formation_energy_per_atom_normalized": 0.7644041331944543,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-5778",
+    "formula": "AlVFe2",
+    "formation_energy_per_atom": -0.42876261999999904,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-5778.cif",
+    "formation_energy_per_atom_normalized": 0.6604178221036371,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228495",
+    "formula": "Ba2NbCu2Pb2ClO8",
+    "formation_energy_per_atom": -2.179449989374999,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1228495.cif",
+    "formation_energy_per_atom_normalized": -0.6691765550239535,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1182264",
+    "formula": "BaIO5",
+    "formation_energy_per_atom": -0.898370357857143,
+    "band_gap": 0.23509999999999903,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1182264.cif",
+    "formation_energy_per_atom_normalized": 0.3037648761619671,
+    "band_gap_normalized": 0.02761593760278145
+  },
+  {
+    "material_id": "mp-1227975",
+    "formula": "BaC2",
+    "formation_energy_per_atom": 3.41647219,
+    "band_gap": 0.0,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-1227975.cif",
+    "formation_energy_per_atom_normalized": 3.580757953383896,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183268",
+    "formula": "AcEuMg2",
+    "formation_energy_per_atom": -0.054028739374999,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183268.cif",
+    "formation_energy_per_atom_normalized": 0.9450169283255985,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228817",
+    "formula": "AlReGe",
+    "formation_energy_per_atom": -0.28877370083333104,
+    "band_gap": 0.11870000000000001,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-1228817.cif",
+    "formation_energy_per_atom_normalized": 0.7667351938058268,
+    "band_gap_normalized": 0.01394305314100456
+  },
+  {
+    "material_id": "mp-259",
+    "formula": "AlMo3",
+    "formation_energy_per_atom": -0.258336353750003,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-259.cif",
+    "formation_energy_per_atom_normalized": 0.7898514430257669,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-8110",
+    "formula": "AlBO3",
+    "formation_energy_per_atom": -3.118357856833333,
+    "band_gap": 5.8392,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-8110.cif",
+    "formation_energy_per_atom_normalized": -1.382248827693133,
+    "band_gap_normalized": 0.6858995442371847
+  },
+  {
+    "material_id": "mp-1229140",
+    "formula": "Ag2SnBiSe4",
+    "formation_energy_per_atom": -0.267650979218768,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1229140.cif",
+    "formation_energy_per_atom_normalized": 0.7827772652685235,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1095943",
+    "formula": "AgSbPd2",
+    "formation_energy_per_atom": 1.640343308958336,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1095943.cif",
+    "formation_energy_per_atom_normalized": 2.2318415137056973,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228823",
+    "formula": "AsIrS",
+    "formation_energy_per_atom": -0.699005755937501,
+    "band_gap": 1.863,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1228823.cif",
+    "formation_energy_per_atom_normalized": 0.45517629224208,
+    "band_gap_normalized": 0.21883663017431754
+  },
+  {
+    "material_id": "mp-1183352",
+    "formula": "Ba3Nd",
+    "formation_energy_per_atom": 0.19415141562500002,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183352.cif",
+    "formation_energy_per_atom_normalized": 1.1335022880620178,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-6215",
+    "formula": "AgHgAsS3",
+    "formation_energy_per_atom": -0.36442808402777704,
+    "band_gap": 1.2453,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-6215.cif",
+    "formation_energy_per_atom_normalized": 0.7092779662847861,
+    "band_gap_normalized": 0.14627872010524834
+  },
+  {
+    "material_id": "mp-2647062",
+    "formula": "Au",
+    "formation_energy_per_atom": 0.021884700000001003,
+    "band_gap": 0.0,
+    "num_atoms": 1,
+    "cif_file": "val_cif\\mp-2647062.cif",
+    "formation_energy_per_atom_normalized": 1.0026709012205135,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183115",
+    "formula": "AcAlO3",
+    "formation_energy_per_atom": -3.690019421500002,
+    "band_gap": 4.1024,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1183115.cif",
+    "formation_energy_per_atom_normalized": -1.8164085841961533,
+    "band_gap_normalized": 0.4818869520274398
+  },
+  {
+    "material_id": "mp-1178561",
+    "formula": "AgClO3",
+    "formation_energy_per_atom": -0.352711819333332,
+    "band_gap": 2.7117,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1178561.cif",
+    "formation_energy_per_atom_normalized": 0.718176116766236,
+    "band_gap_normalized": 0.31852887280928444
+  },
+  {
+    "material_id": "mp-865953",
+    "formula": "AcYbZn2",
+    "formation_energy_per_atom": -0.24207845062499803,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-865953.cif",
+    "formation_energy_per_atom_normalized": 0.8021988312328394,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1293197",
+    "formula": "Al(FeO2)2",
+    "formation_energy_per_atom": -2.234448979285713,
+    "band_gap": 1.0647,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1293197.cif",
+    "formation_energy_per_atom_normalized": -0.7109466328871924,
+    "band_gap_normalized": 0.12506460555372834
+  },
+  {
+    "material_id": "mp-1214485",
+    "formula": "Ba3Ta2CoO9",
+    "formation_energy_per_atom": -3.16411224397778,
+    "band_gap": 2.229399999999999,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-1214485.cif",
+    "formation_energy_per_atom_normalized": -1.4169979079346233,
+    "band_gap_normalized": 0.261875675421698
+  },
+  {
+    "material_id": "mp-22442",
+    "formula": "Ba2NaOsO6",
+    "formation_energy_per_atom": -2.386168429137932,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-22442.cif",
+    "formation_energy_per_atom_normalized": -0.8261729896617993,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1104001",
+    "formula": "Ba(MoSe)3",
+    "formation_energy_per_atom": -1.009349429575893,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1104001.cif",
+    "formation_energy_per_atom_normalized": 0.21947961066149813,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1188122",
+    "formula": "Ba2ErInSe5",
+    "formation_energy_per_atom": -1.875334409820601,
+    "band_gap": 1.1854,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1188122.cif",
+    "formation_energy_per_atom_normalized": -0.4382099234906604,
+    "band_gap_normalized": 0.1392425879810177
+  },
+  {
+    "material_id": "mp-28897",
+    "formula": "BIrPd",
+    "formation_energy_per_atom": -0.30419117,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-28897.cif",
+    "formation_energy_per_atom_normalized": 0.7550260899006223,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1029640",
+    "formula": "Ba3OsN3",
+    "formation_energy_per_atom": -0.639653886428574,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1029640.cif",
+    "formation_energy_per_atom_normalized": 0.5002522511777135,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1048138",
+    "formula": "Ba2YW3O8",
+    "formation_energy_per_atom": -2.286321872142856,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1048138.cif",
+    "formation_energy_per_atom_normalized": -0.7503425341055933,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-32780",
+    "formula": "AuCl",
+    "formation_energy_per_atom": -0.264202023750002,
+    "band_gap": 1.674399999999999,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-32780.cif",
+    "formation_energy_per_atom_normalized": 0.7853966431645736,
+    "band_gap_normalized": 0.19668279847765813
+  },
+  {
+    "material_id": "mp-1214738",
+    "formula": "Ba2EuCu2HgO7",
+    "formation_energy_per_atom": -1.9467180563461541,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1214738.cif",
+    "formation_energy_per_atom_normalized": -0.49242365502236296,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-867912",
+    "formula": "Ba2SnHg",
+    "formation_energy_per_atom": -0.6317105993750011,
+    "band_gap": 0.0374,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-867912.cif",
+    "formation_energy_per_atom_normalized": 0.5062849386735464,
+    "band_gap_normalized": 0.004393177653526289
+  },
+  {
+    "material_id": "mp-2217995",
+    "formula": "Ba2DyMgNbO6",
+    "formation_energy_per_atom": -2.846686045151514,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217995.cif",
+    "formation_energy_per_atom_normalized": -1.175922261594032,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2218048",
+    "formula": "Ba2MgCuTeO6",
+    "formation_energy_per_atom": -2.134559377424241,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2218048.cif",
+    "formation_energy_per_atom_normalized": -0.635083486050221,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1229048",
+    "formula": "Al2Ni3",
+    "formation_energy_per_atom": -0.528356531,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1229048.cif",
+    "formation_energy_per_atom_normalized": 0.5847792435783227,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183234",
+    "formula": "AcSe3",
+    "formation_energy_per_atom": -1.202043878671876,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183234.cif",
+    "formation_energy_per_atom_normalized": 0.07313397493946527,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1205758",
+    "formula": "Ba2EuMoO6",
+    "formation_energy_per_atom": -2.8686539884999993,
+    "band_gap": 0.047900000000000005,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1205758.cif",
+    "formation_energy_per_atom_normalized": -1.1926062535300854,
+    "band_gap_normalized": 0.005626556406521638
+  },
+  {
+    "material_id": "mp-567658",
+    "formula": "Ba2Li3NbN4",
+    "formation_energy_per_atom": -0.9247732095000011,
+    "band_gap": 2.378599999999999,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-567658.cif",
+    "formation_energy_per_atom_normalized": 0.28371270482710986,
+    "band_gap_normalized": 0.2794014001785462
+  },
+  {
+    "material_id": "mp-1096822",
+    "formula": "Al2ZnS4",
+    "formation_energy_per_atom": -1.044666906607142,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1096822.cif",
+    "formation_energy_per_atom_normalized": 0.19265704959404403,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1096125",
+    "formula": "AlVCr2",
+    "formation_energy_per_atom": 3.157587792500001,
+    "band_gap": 0.04870000000000001,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1096125.cif",
+    "formation_energy_per_atom_normalized": 3.3841430435699595,
+    "band_gap_normalized": 0.0057205281210355695
+  },
+  {
+    "material_id": "mp-1105202",
+    "formula": "Ba2InBiSe5",
+    "formation_energy_per_atom": -1.470125419820601,
+    "band_gap": 1.061,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1105202.cif",
+    "formation_energy_per_atom_normalized": -0.13046588872453874,
+    "band_gap_normalized": 0.1246299863741014
+  },
+  {
+    "material_id": "mp-1228923",
+    "formula": "AlCr2",
+    "formation_energy_per_atom": 0.07268553333333701,
+    "band_gap": 0.0,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-1228923.cif",
+    "formation_energy_per_atom_normalized": 1.041252605489913,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2232323",
+    "formula": "Ba2NdMgNb(CuO4)2",
+    "formation_energy_per_atom": -2.415328997499999,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-2232323.cif",
+    "formation_energy_per_atom_normalized": -0.8483195638624751,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-30274",
+    "formula": "AcBrO",
+    "formation_energy_per_atom": -3.396185964166668,
+    "band_gap": 4.241,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-30274.cif",
+    "formation_energy_per_atom_normalized": -1.593250915090541,
+    "band_gap_normalized": 0.49816755156697834
+  },
+  {
+    "material_id": "mp-761035",
+    "formula": "AgRuO4",
+    "formation_energy_per_atom": -1.012188526944443,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-761035.cif",
+    "formation_energy_per_atom_normalized": 0.2173234016413293,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1253219",
+    "formula": "AlO3",
+    "formation_energy_per_atom": -1.58773486125,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1253219.cif",
+    "formation_energy_per_atom_normalized": -0.21978672050586986,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-862690",
+    "formula": "Ac",
+    "formation_energy_per_atom": 0.0,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-862690.cif",
+    "formation_energy_per_atom_normalized": 0.986050130102759,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-985540",
+    "formula": "Ac3La",
+    "formation_energy_per_atom": 0.024142175625001,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-985540.cif",
+    "formation_energy_per_atom_normalized": 1.004385386028029,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1097427",
+    "formula": "AlFeTc2",
+    "formation_energy_per_atom": 3.5441269975000003,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1097427.cif",
+    "formation_energy_per_atom_normalized": 3.677707938420858,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-996982",
+    "formula": "AgBiO2",
+    "formation_energy_per_atom": -1.105013017916666,
+    "band_gap": 0.956399999999999,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-996982.cif",
+    "formation_energy_per_atom_normalized": 0.14682599392857518,
+    "band_gap_normalized": 0.11234318470140477
+  },
+  {
+    "material_id": "mp-1078636",
+    "formula": "Ba2ZnAs2",
+    "formation_energy_per_atom": -0.94581561,
+    "band_gap": 0.6404000000000001,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1078636.cif",
+    "formation_energy_per_atom_normalized": 0.26773163483398277,
+    "band_gap_normalized": 0.07522435746840203
+  },
+  {
+    "material_id": "mp-1183076",
+    "formula": "Ac2AgPb",
+    "formation_energy_per_atom": -0.48027804250000306,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183076.cif",
+    "formation_energy_per_atom_normalized": 0.6212934088648472,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-861937",
+    "formula": "Ba2AsAu",
+    "formation_energy_per_atom": -0.9461468618750001,
+    "band_gap": 0.5211,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-861937.cif",
+    "formation_energy_per_atom_normalized": 0.26748005900261645,
+    "band_gap_normalized": 0.06121082554151201
+  },
+  {
+    "material_id": "mp-1183135",
+    "formula": "Al2TcPd",
+    "formation_energy_per_atom": -0.688403215000001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183135.cif",
+    "formation_energy_per_atom_normalized": 0.4632286030431786,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2217982",
+    "formula": "Ba2LaMgSbO6",
+    "formation_energy_per_atom": -2.7822983190909083,
+    "band_gap": 2.8393,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217982.cif",
+    "formation_energy_per_atom_normalized": -1.1270217211412976,
+    "band_gap_normalized": 0.33351736127425646
+  },
+  {
+    "material_id": "mp-861734",
+    "formula": "AcZnAu2",
+    "formation_energy_per_atom": -0.544362240624998,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-861734.cif",
+    "formation_energy_per_atom_normalized": 0.5726233887457538,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1190301",
+    "formula": "Ba(ClO)2",
+    "formation_energy_per_atom": -0.893265058499999,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1190301.cif",
+    "formation_energy_per_atom_normalized": 0.307642197400216,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2240254",
+    "formula": "Ba2LaMgBiO6",
+    "formation_energy_per_atom": -2.692634605454546,
+    "band_gap": 2.4396,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2240254.cif",
+    "formation_energy_per_atom_normalized": -1.0589248287042166,
+    "band_gap_normalized": 0.2865667434102335
+  },
+  {
+    "material_id": "mp-1229205",
+    "formula": "Ag(OsO3)2",
+    "formation_energy_per_atom": -1.2330770879629631,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1229205.cif",
+    "formation_energy_per_atom_normalized": 0.04956518630281465,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1205596",
+    "formula": "Ba2NdTaO6",
+    "formation_energy_per_atom": -3.481332092483332,
+    "band_gap": 3.3164,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1205596.cif",
+    "formation_energy_per_atom_normalized": -1.6579168374159177,
+    "band_gap_normalized": 0.38955974251750225
+  },
+  {
+    "material_id": "mp-1214894",
+    "formula": "Al11Cr4",
+    "formation_energy_per_atom": -0.150564295466665,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-1214894.cif",
+    "formation_energy_per_atom_normalized": 0.8717010783242435,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-28967",
+    "formula": "Ba(PdS2)2",
+    "formation_energy_per_atom": -1.124628872142858,
+    "band_gap": 0.7791999999999991,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-28967.cif",
+    "formation_energy_per_atom_normalized": 0.13192834290421762,
+    "band_gap_normalized": 0.091528449936569
+  },
+  {
+    "material_id": "mp-1228433",
+    "formula": "Ba2Na(SnAs)6",
+    "formation_energy_per_atom": -0.453373910425287,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-1228433.cif",
+    "formation_energy_per_atom_normalized": 0.6417262876036771,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1188181",
+    "formula": "BaEu2PtO5",
+    "formation_energy_per_atom": -2.653670721111114,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1188181.cif",
+    "formation_energy_per_atom_normalized": -1.0293329310071582,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1699",
+    "formula": "AlCr2",
+    "formation_energy_per_atom": 0.035209829999999005,
+    "band_gap": 0.0,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-1699.cif",
+    "formation_energy_per_atom_normalized": 1.0127909364891843,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-984",
+    "formula": "BN",
+    "formation_energy_per_atom": -1.407274898125001,
+    "band_gap": 4.273999999999999,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-984.cif",
+    "formation_energy_per_atom_normalized": -0.0827328087310281,
+    "band_gap_normalized": 0.502043884790678
+  },
+  {
+    "material_id": "mp-1100158",
+    "formula": "BaHfMg6",
+    "formation_energy_per_atom": 0.26352960750000004,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1100158.cif",
+    "formation_energy_per_atom_normalized": 1.1861929371327373,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183359",
+    "formula": "Ba3Er",
+    "formation_energy_per_atom": 0.2337806125,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183359.cif",
+    "formation_energy_per_atom_normalized": 1.1635994706068904,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1147642",
+    "formula": "Ba2NbBiO6",
+    "formation_energy_per_atom": -2.8360725860000002,
+    "band_gap": 2.058599999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1147642.cif",
+    "formation_energy_per_atom_normalized": -1.1678616587379296,
+    "band_gap_normalized": 0.2418127143729736
+  },
+  {
+    "material_id": "mp-1078457",
+    "formula": "Ba2ZrTiO6",
+    "formation_energy_per_atom": -3.5609177323333343,
+    "band_gap": 2.2161,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1078457.cif",
+    "formation_energy_per_atom_normalized": -1.7183597360714562,
+    "band_gap_normalized": 0.26031339566790396
+  },
+  {
+    "material_id": "mp-755117",
+    "formula": "Ba2IrO4",
+    "formation_energy_per_atom": -2.259269779999999,
+    "band_gap": 0.0,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-755117.cif",
+    "formation_energy_per_atom_normalized": -0.7297972841472747,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1236128",
+    "formula": "Ba2LiTmCu3O7",
+    "formation_energy_per_atom": -2.092314817023809,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1236128.cif",
+    "formation_energy_per_atom_normalized": -0.6030000136066553,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228964",
+    "formula": "AlAg(PSe3)2",
+    "formation_energy_per_atom": -0.5870029005014871,
+    "band_gap": 1.6205999999999992,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1228964.cif",
+    "formation_energy_per_atom_normalized": 0.5402390906691474,
+    "band_gap_normalized": 0.19036320067659626
+  },
+  {
+    "material_id": "mp-27863",
+    "formula": "AlClO",
+    "formation_energy_per_atom": -2.785187891666666,
+    "band_gap": 5.593999999999999,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-27863.cif",
+    "formation_energy_per_atom_normalized": -1.1292162645624917,
+    "band_gap_normalized": 0.6570972137386646
+  },
+  {
+    "material_id": "mp-4559",
+    "formula": "BaCO3",
+    "formation_energy_per_atom": -2.6609345259999992,
+    "band_gap": 4.3635,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-4559.cif",
+    "formation_energy_per_atom_normalized": -1.0348495722452005,
+    "band_gap_normalized": 0.5125569703519242
+  },
+  {
+    "material_id": "mp-10044",
+    "formula": "BAs",
+    "formation_energy_per_atom": -0.041637114791665,
+    "band_gap": 1.203699999999999,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-10044.cif",
+    "formation_energy_per_atom_normalized": 0.9544279943204134,
+    "band_gap_normalized": 0.1413921909505238
+  },
+  {
+    "material_id": "mp-2217992",
+    "formula": "Ba2Mg(BiO3)2",
+    "formation_energy_per_atom": -2.130186685909091,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217992.cif",
+    "formation_energy_per_atom_normalized": -0.6317625584230727,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1076925",
+    "formula": "Ba3Np",
+    "formation_energy_per_atom": 0.679833552812499,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1076925.cif",
+    "formation_energy_per_atom_normalized": 1.5023632566005343,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-568744",
+    "formula": "Ba2Cd3Bi4",
+    "formation_energy_per_atom": -0.45274788055555903,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-568744.cif",
+    "formation_energy_per_atom_normalized": 0.6422017384518781,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1247383",
+    "formula": "Ba3(MoN2)2",
+    "formation_energy_per_atom": -0.582459164444445,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1247383.cif",
+    "formation_energy_per_atom_normalized": 0.5436899214789634,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-19035",
+    "formula": "BaFeO3",
+    "formation_energy_per_atom": -2.102256507666665,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-19035.cif",
+    "formation_energy_per_atom_normalized": -0.6105504284946099,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-5606",
+    "formula": "AlTlF4",
+    "formation_energy_per_atom": -3.247533628333334,
+    "band_gap": 4.2492,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-5606.cif",
+    "formation_energy_per_atom_normalized": -1.4803539391207863,
+    "band_gap_normalized": 0.49913076164074616
+  },
+  {
+    "material_id": "mp-2232039",
+    "formula": "Ba5MgBi3O11",
+    "formation_energy_per_atom": -2.366920361,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-2232039.cif",
+    "formation_energy_per_atom_normalized": -0.8115546611044284,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228732",
+    "formula": "BH4N",
+    "formation_energy_per_atom": -0.020787801041667,
+    "band_gap": 5.732799999999999,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1228732.cif",
+    "formation_energy_per_atom_normalized": 0.9702624207370857,
+    "band_gap_normalized": 0.6734013062068317
+  },
+  {
+    "material_id": "mp-1183188",
+    "formula": "AlTc3",
+    "formation_energy_per_atom": -0.152410869999997,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183188.cif",
+    "formation_energy_per_atom_normalized": 0.87029866053143,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1246600",
+    "formula": "Ba3CuN3",
+    "formation_energy_per_atom": -0.318260661428572,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1246600.cif",
+    "formation_energy_per_atom_normalized": 0.7443407345255203,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1019508",
+    "formula": "AlGa3N4",
+    "formation_energy_per_atom": -0.9113563118750001,
+    "band_gap": 2.180799999999999,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1019508.cif",
+    "formation_energy_per_atom_normalized": 0.2939024348455919,
+    "band_gap_normalized": 0.25616689376497664
+  },
+  {
+    "material_id": "mp-1097365",
+    "formula": "Ba2ZnAg",
+    "formation_energy_per_atom": 1.168252914583333,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1097365.cif",
+    "formation_energy_per_atom_normalized": 1.8733030648443012,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-18977",
+    "formula": "Ba2CaWO6",
+    "formation_energy_per_atom": -3.02969635,
+    "band_gap": 3.183,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-18977.cif",
+    "formation_energy_per_atom_normalized": -1.3149130811655596,
+    "band_gap_normalized": 0.3738899591223042
+  },
+  {
+    "material_id": "mp-1324064",
+    "formula": "Ba2Mg2Tl2Cr3O10",
+    "formation_energy_per_atom": -2.13278838508772,
+    "band_gap": 0.0,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1324064.cif",
+    "formation_energy_per_atom_normalized": -0.6337384706615425,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-10089",
+    "formula": "Ba5Sb4",
+    "formation_energy_per_atom": -1.137742783333328,
+    "band_gap": 0.264899999999999,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-10089.cif",
+    "formation_energy_per_atom_normalized": 0.12196872196560056,
+    "band_gap_normalized": 0.031116383968425393
+  },
+  {
+    "material_id": "mp-1214867",
+    "formula": "Ba2GdCu2HgO7",
+    "formation_energy_per_atom": -2.077383540576923,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1214867.cif",
+    "formation_energy_per_atom_normalized": -0.5916601584421066,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2217308",
+    "formula": "BaLaMg(CoO3)2",
+    "formation_energy_per_atom": -2.395161896363636,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217308.cif",
+    "formation_energy_per_atom_normalized": -0.8330032573974068,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1106244",
+    "formula": "Al4SiC4",
+    "formation_energy_per_atom": -0.029639734304093,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1106244.cif",
+    "formation_energy_per_atom_normalized": 0.9635396437876913,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-8073",
+    "formula": "AsPd2",
+    "formation_energy_per_atom": -0.371112764999999,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-8073.cif",
+    "formation_energy_per_atom_normalized": 0.7042011522350389,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-9127",
+    "formula": "Ba(SbO3)2",
+    "formation_energy_per_atom": -2.376879317777779,
+    "band_gap": 2.8606,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-9127.cif",
+    "formation_energy_per_atom_normalized": -0.819118189102302,
+    "band_gap_normalized": 0.3360193581731899
+  },
+  {
+    "material_id": "mp-697853",
+    "formula": "Ba3WO6",
+    "formation_energy_per_atom": -2.7614866235,
+    "band_gap": 2.5551,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-697853.cif",
+    "formation_energy_per_atom_normalized": -1.1112158645844863,
+    "band_gap_normalized": 0.3001339096931824
+  },
+  {
+    "material_id": "mp-8566",
+    "formula": "Ag",
+    "formation_energy_per_atom": 0.0,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-8566.cif",
+    "formation_energy_per_atom_normalized": 0.986050130102759,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-985294",
+    "formula": "Ac3Er",
+    "formation_energy_per_atom": 0.071818423125002,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-985294.cif",
+    "formation_energy_per_atom_normalized": 1.0405940613788855,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-25469",
+    "formula": "AlCl3",
+    "formation_energy_per_atom": -1.692806269374999,
+    "band_gap": 5.263,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-25469.cif",
+    "formation_energy_per_atom_normalized": -0.2995852932743197,
+    "band_gap_normalized": 0.6182164168585256
+  },
+  {
+    "material_id": "mp-1041560",
+    "formula": "Ba2YAg3O8",
+    "formation_energy_per_atom": -1.754712076071427,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1041560.cif",
+    "formation_energy_per_atom_normalized": -0.34660089065336686,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1521909",
+    "formula": "BaCe2EuO6",
+    "formation_energy_per_atom": -3.4643288895,
+    "band_gap": 0.43869999999999904,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1521909.cif",
+    "formation_energy_per_atom_normalized": -1.6450034163932548,
+    "band_gap_normalized": 0.05153173894657697
+  },
+  {
+    "material_id": "mp-1183262",
+    "formula": "AcCe3",
+    "formation_energy_per_atom": 0.14289171312499602,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183262.cif",
+    "formation_energy_per_atom_normalized": 1.0945720864683606,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1214679",
+    "formula": "Ba2CaNbO6",
+    "formation_energy_per_atom": -3.087818578,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1214679.cif",
+    "formation_energy_per_atom_normalized": -1.359055164376291,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1041771",
+    "formula": "AlTe(WO4)2",
+    "formation_energy_per_atom": -2.071869630555555,
+    "band_gap": 0.07880000000000001,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1041771.cif",
+    "formation_energy_per_atom_normalized": -0.5874725096998781,
+    "band_gap_normalized": 0.009256213879622235
+  },
+  {
+    "material_id": "mp-1183333",
+    "formula": "Ba3Y",
+    "formation_energy_per_atom": 0.24040096500000002,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183333.cif",
+    "formation_energy_per_atom_normalized": 1.1686274291176926,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228298",
+    "formula": "Ba3SrTl2Cu2HgO10",
+    "formation_energy_per_atom": -1.867928634166668,
+    "band_gap": 0.0,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1228298.cif",
+    "formation_energy_per_atom_normalized": -0.43258545972860507,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-623837",
+    "formula": "As(CN)3",
+    "formation_energy_per_atom": 0.5109181082142841,
+    "band_gap": 4.728,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-623837.cif",
+    "formation_energy_per_atom_normalized": 1.374077059260816,
+    "band_gap_normalized": 0.5553728327773341
+  },
+  {
+    "material_id": "mp-1080470",
+    "formula": "Ba2SmOsO6",
+    "formation_energy_per_atom": -2.8243193915,
+    "band_gap": 0.07050000000000001,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1080470.cif",
+    "formation_energy_per_atom_normalized": -1.1589354611804148,
+    "band_gap_normalized": 0.008281257341540197
+  },
+  {
+    "material_id": "mp-1183319",
+    "formula": "Ba3Pm",
+    "formation_energy_per_atom": 0.21618289812500002,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183319.cif",
+    "formation_energy_per_atom_normalized": 1.150234536071691,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1048426",
+    "formula": "Ba2YNi3O7",
+    "formation_energy_per_atom": -2.179975938076922,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1048426.cif",
+    "formation_energy_per_atom_normalized": -0.6695759972367481,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228115",
+    "formula": "Ba3SrCa2(WO6)2",
+    "formation_energy_per_atom": -3.024318170000001,
+    "band_gap": 3.328,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1228115.cif",
+    "formation_energy_per_atom_normalized": -1.3108285152903103,
+    "band_gap_normalized": 0.39092233237795426
+  },
+  {
+    "material_id": "mp-2230568",
+    "formula": "Ba2MgNb4O12",
+    "formation_energy_per_atom": -2.976342654473684,
+    "band_gap": 0.0,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-2230568.cif",
+    "formation_energy_per_atom_normalized": -1.2743925548787374,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1097597",
+    "formula": "Al2TcPd",
+    "formation_energy_per_atom": 2.069802251083747,
+    "band_gap": 1.026799999999999,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1097597.cif",
+    "formation_energy_per_atom_normalized": 2.558002657406049,
+    "band_gap_normalized": 0.12061269557863073
+  },
+  {
+    "material_id": "mp-10883",
+    "formula": "AlCrCo2",
+    "formation_energy_per_atom": -0.22062925874999803,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-10883.cif",
+    "formation_energy_per_atom_normalized": 0.8184888470345254,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1229128",
+    "formula": "Ag3PO4",
+    "formation_energy_per_atom": -1.409352184955356,
+    "band_gap": 0.42099999999999904,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1229128.cif",
+    "formation_energy_per_atom_normalized": -0.08431044557106962,
+    "band_gap_normalized": 0.04945261476295624
+  },
+  {
+    "material_id": "mp-752677",
+    "formula": "Ba2YBr7",
+    "formation_energy_per_atom": -2.382641,
+    "band_gap": 3.2396,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-752677.cif",
+    "formation_energy_per_atom_normalized": -0.8234940133753681,
+    "band_gap_normalized": 0.38053845792416485
+  },
+  {
+    "material_id": "mp-23317",
+    "formula": "AsBr3",
+    "formation_energy_per_atom": -0.860313386875,
+    "band_gap": 3.1271,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-23317.cif",
+    "formation_energy_per_atom_normalized": 0.33266800045104544,
+    "band_gap_normalized": 0.36732368557064327
+  },
+  {
+    "material_id": "mp-1028411",
+    "formula": "BaMg14Co",
+    "formation_energy_per_atom": 0.156767139375,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1028411.cif",
+    "formation_energy_per_atom_normalized": 1.105110055179953,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-552169",
+    "formula": "AgClO2",
+    "formation_energy_per_atom": -0.09205651541666601,
+    "band_gap": 0.911899999999999,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-552169.cif",
+    "formation_energy_per_atom_normalized": 0.9161359767153071,
+    "band_gap_normalized": 0.10711600808156735
+  },
+  {
+    "material_id": "mp-1183090",
+    "formula": "Ac3Cd",
+    "formation_energy_per_atom": -0.07830334427082801,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183090.cif",
+    "formation_energy_per_atom_normalized": 0.9265810963540623,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1214944",
+    "formula": "AgRh(SO4)2",
+    "formation_energy_per_atom": -1.462700816388887,
+    "band_gap": 1.1739,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1214944.cif",
+    "formation_energy_per_atom_normalized": -0.12482712583180512,
+    "band_gap_normalized": 0.13789174458487996
+  },
+  {
+    "material_id": "mp-32868",
+    "formula": "Ag2S",
+    "formation_energy_per_atom": -0.061040652048610006,
+    "band_gap": 0.6242999999999991,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-32868.cif",
+    "formation_energy_per_atom_normalized": 0.9396915916453714,
+    "band_gap_normalized": 0.07333317671380904
+  },
+  {
+    "material_id": "mp-2217706",
+    "formula": "Ba2MgFeMoO6",
+    "formation_energy_per_atom": -2.158827680454546,
+    "band_gap": 1.298999999999999,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217706.cif",
+    "formation_energy_per_atom_normalized": -0.653514531944521,
+    "band_gap_normalized": 0.15258657144199586
+  },
+  {
+    "material_id": "mp-1228620",
+    "formula": "Ba2Ca2Tl2Cu3O10",
+    "formation_energy_per_atom": -1.9379042850877202,
+    "band_gap": 0.0,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1228620.cif",
+    "formation_energy_per_atom_normalized": -0.48572986096666804,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1096171",
+    "formula": "AlZnCo2",
+    "formation_energy_per_atom": 2.235773549886364,
+    "band_gap": 0.0495,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1096171.cif",
+    "formation_energy_per_atom_normalized": 2.6840528646062665,
+    "band_gap_normalized": 0.0058144998355495
+  },
+  {
+    "material_id": "mp-1078227",
+    "formula": "BaCoSO",
+    "formation_energy_per_atom": -1.787717766874999,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1078227.cif",
+    "formation_energy_per_atom_normalized": -0.3716677196448321,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1095990",
+    "formula": "Ba2NaLi",
+    "formation_energy_per_atom": 1.129113396321839,
+    "band_gap": 0.1102,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1095990.cif",
+    "formation_energy_per_atom_normalized": 1.843577778471473,
+    "band_gap_normalized": 0.01294460367429404
+  },
+  {
+    "material_id": "mp-866066",
+    "formula": "B2S3",
+    "formation_energy_per_atom": -0.630010007166665,
+    "band_gap": 1.531499999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-866066.cif",
+    "formation_energy_per_atom_normalized": 0.5075764872832778,
+    "band_gap_normalized": 0.17989710097260714
+  },
+  {
+    "material_id": "mp-1008528",
+    "formula": "B2AsP",
+    "formation_energy_per_atom": -0.23964713574404603,
+    "band_gap": 1.062299999999999,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1008528.cif",
+    "formation_energy_per_atom_normalized": 0.8040453417242555,
+    "band_gap_normalized": 0.12478269041018641
+  },
+  {
+    "material_id": "mp-571655",
+    "formula": "B4C",
+    "formation_energy_per_atom": 0.771254706,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-571655.cif",
+    "formation_energy_per_atom_normalized": 1.5717948714936125,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-861953",
+    "formula": "AlFeRh2",
+    "formation_energy_per_atom": -0.595923447499998,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-861953.cif",
+    "formation_energy_per_atom_normalized": 0.5334642036518515,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1097296",
+    "formula": "AlSnRu2",
+    "formation_energy_per_atom": 2.727687154196431,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1097296.cif",
+    "formation_energy_per_atom_normalized": 3.0576464449133707,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-6474",
+    "formula": "Ba3MgNb2O9",
+    "formation_energy_per_atom": -3.266047576,
+    "band_gap": 2.647999999999999,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-6474.cif",
+    "formation_energy_per_atom_normalized": -1.494414725270641,
+    "band_gap_normalized": 0.3110463750411125
+  },
+  {
+    "material_id": "mp-1247390",
+    "formula": "Ba2SrN2",
+    "formation_energy_per_atom": -0.5594063920000001,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1247390.cif",
+    "formation_energy_per_atom_normalized": 0.5611978084698191,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-629015",
+    "formula": "BN",
+    "formation_energy_per_atom": -1.4112335681250001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-629015.cif",
+    "formation_energy_per_atom_normalized": -0.08573929947573578,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1101631",
+    "formula": "AgClO2",
+    "formation_energy_per_atom": 0.049375238333333,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1101631.cif",
+    "formation_energy_per_atom_normalized": 1.0235491378672186,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1016652",
+    "formula": "BaHfMg6",
+    "formation_energy_per_atom": 0.186348476249999,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1016652.cif",
+    "formation_energy_per_atom_normalized": 1.12757619040486,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1079113",
+    "formula": "Ba2SrUO6",
+    "formation_energy_per_atom": -3.500291717,
+    "band_gap": 2.2601,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1079113.cif",
+    "formation_energy_per_atom_normalized": -1.672316101722492,
+    "band_gap_normalized": 0.2654818399661702
+  },
+  {
+    "material_id": "mp-1018166",
+    "formula": "AlTc2",
+    "formation_energy_per_atom": -0.467612646666665,
+    "band_gap": 0.0,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-1018166.cif",
+    "formation_energy_per_atom_normalized": 0.6309123958859927,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1229007",
+    "formula": "AgSbTeSe",
+    "formation_energy_per_atom": -0.298649990169269,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1229007.cif",
+    "formation_energy_per_atom_normalized": 0.7592344492424864,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1229055",
+    "formula": "AgSbTe2",
+    "formation_energy_per_atom": 0.098111326250001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1229055.cif",
+    "formation_energy_per_atom_normalized": 1.0605627301228884,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2228574",
+    "formula": "Ba3MgMn2O8",
+    "formation_energy_per_atom": -2.399349170775863,
+    "band_gap": 0.6212,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-2228574.cif",
+    "formation_energy_per_atom_normalized": -0.8361833663142689,
+    "band_gap_normalized": 0.07296903632006767
+  },
+  {
+    "material_id": "mp-7848",
+    "formula": "AlPO4",
+    "formation_energy_per_atom": -3.120438762440476,
+    "band_gap": 5.669599999999999,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-7848.cif",
+    "formation_energy_per_atom_normalized": -1.3838292128852523,
+    "band_gap_normalized": 0.6659775407602311
+  },
+  {
+    "material_id": "mp-643471",
+    "formula": "Ba2Y(Cu2O3)2",
+    "formation_energy_per_atom": -1.823967308461537,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-643471.cif",
+    "formation_energy_per_atom_normalized": -0.39919815569528483,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183027",
+    "formula": "Ag2IO6",
+    "formation_energy_per_atom": -0.010084794259259,
+    "band_gap": 0.0,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-1183027.cif",
+    "formation_energy_per_atom_normalized": 0.9783910323242754,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2658",
+    "formula": "AlFe",
+    "formation_energy_per_atom": -0.326887014999999,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-2658.cif",
+    "formation_energy_per_atom_normalized": 0.7377892785635238,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228402",
+    "formula": "Ba2NdTlCu2O7",
+    "formation_energy_per_atom": -2.180424118141026,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1228402.cif",
+    "formation_energy_per_atom_normalized": -0.6699163765092542,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1247838",
+    "formula": "Al2Se3",
+    "formation_energy_per_atom": 0.8037999825625001,
+    "band_gap": 0.5859999999999991,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1247838.cif",
+    "formation_energy_per_atom_normalized": 1.596512029723303,
+    "band_gap_normalized": 0.06883428088145457
+  },
+  {
+    "material_id": "mp-1047093",
+    "formula": "BaCa(SbO2)4",
+    "formation_energy_per_atom": -2.013934310714284,
+    "band_gap": 0.142599999999999,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1047093.cif",
+    "formation_energy_per_atom_normalized": -0.5434723776114502,
+    "band_gap_normalized": 0.016750458112108138
+  },
+  {
+    "material_id": "mp-1214901",
+    "formula": "Al12Fe7",
+    "formation_energy_per_atom": -0.31331543842105103,
+    "band_gap": 0.0,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1214901.cif",
+    "formation_energy_per_atom_normalized": 0.748096482593086,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-16526",
+    "formula": "AlPt2",
+    "formation_energy_per_atom": -0.9216475133333311,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-16526.cif",
+    "formation_energy_per_atom_normalized": 0.2860865770104097,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1227842",
+    "formula": "BaLaTiFeO6",
+    "formation_energy_per_atom": -3.112630032333333,
+    "band_gap": 1.783799999999999,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1227842.cif",
+    "formation_energy_per_atom_normalized": -1.3778987173412816,
+    "band_gap_normalized": 0.20953343043743822
+  },
+  {
+    "material_id": "mp-1008511",
+    "formula": "BaGaCu2",
+    "formation_energy_per_atom": -0.21939949437500103,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1008511.cif",
+    "formation_energy_per_atom_normalized": 0.8194228160725104,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1028370",
+    "formula": "BaMg14Ni",
+    "formation_energy_per_atom": 0.109900008125,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1028370.cif",
+    "formation_energy_per_atom_normalized": 1.0695158792738648,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1227993",
+    "formula": "BaGa2SiS6",
+    "formation_energy_per_atom": -1.330769891999999,
+    "band_gap": 3.0907,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1227993.cif",
+    "formation_energy_per_atom_normalized": -0.02462955869031471,
+    "band_gap_normalized": 0.3630479725602594
+  },
+  {
+    "material_id": "mp-2226768",
+    "formula": "Ba2LaMgNbO6",
+    "formation_energy_per_atom": -2.745072660909091,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2226768.cif",
+    "formation_energy_per_atom_normalized": -1.098749953909043,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1025237",
+    "formula": "Ba2RuO4",
+    "formation_energy_per_atom": -2.391290938571427,
+    "band_gap": 0.0,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-1025237.cif",
+    "formation_energy_per_atom_normalized": -0.8300633814351686,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183366",
+    "formula": "BaCd3",
+    "formation_energy_per_atom": -0.221404224999998,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183366.cif",
+    "formation_energy_per_atom_normalized": 0.8179002834871505,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2242187",
+    "formula": "Ba2MgZnWO6",
+    "formation_energy_per_atom": -2.399370787727273,
+    "band_gap": 1.5369000000000002,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2242187.cif",
+    "formation_energy_per_atom_normalized": -0.8361997837383892,
+    "band_gap_normalized": 0.18053141004557632
+  },
+  {
+    "material_id": "mp-9793",
+    "formula": "Ba3BAsO3",
+    "formation_energy_per_atom": -2.533021692708333,
+    "band_gap": 1.523299999999999,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-9793.cif",
+    "formation_energy_per_atom_normalized": -0.9377036243837189,
+    "band_gap_normalized": 0.17893389089883935
+  },
+  {
+    "material_id": "mp-1006278",
+    "formula": "AcEuAu2",
+    "formation_energy_per_atom": -0.779867236875,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1006278.cif",
+    "formation_energy_per_atom_normalized": 0.39376443067190664,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1182330",
+    "formula": "AsS",
+    "formation_energy_per_atom": 0.113592987656249,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1182330.cif",
+    "formation_energy_per_atom_normalized": 1.0723205861024452,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-30106",
+    "formula": "AsCl5",
+    "formation_energy_per_atom": -0.48620065583333305,
+    "band_gap": 1.4376,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-30106.cif",
+    "formation_energy_per_atom_normalized": 0.61679536225547,
+    "band_gap_normalized": 0.16886717098153456
+  },
+  {
+    "material_id": "mp-1228366",
+    "formula": "Ba2Tl2Cu2HgO8",
+    "formation_energy_per_atom": -1.497671728611112,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-1228366.cif",
+    "formation_energy_per_atom_normalized": -0.15138648135528304,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2217786",
+    "formula": "Ba3MgWO6",
+    "formation_energy_per_atom": -2.392751859545455,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217786.cif",
+    "formation_energy_per_atom_normalized": -0.8311729069543872,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1519364",
+    "formula": "Ba2CeBiO6",
+    "formation_energy_per_atom": -2.86405742,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1519364.cif",
+    "formation_energy_per_atom_normalized": -1.1891152980696238,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228831",
+    "formula": "AlV6Sb",
+    "formation_energy_per_atom": -0.20629014624999903,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1228831.cif",
+    "formation_energy_per_atom_normalized": 0.8293789715002116,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-19996",
+    "formula": "Ba2GdNbO6",
+    "formation_energy_per_atom": -3.418899239,
+    "band_gap": 2.664399999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-19996.cif",
+    "formation_energy_per_atom_normalized": -1.6105009638615755,
+    "band_gap_normalized": 0.3129727951886481
+  },
+  {
+    "material_id": "mp-1247530",
+    "formula": "Ba2CoN2",
+    "formation_energy_per_atom": -0.514812646,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1247530.cif",
+    "formation_energy_per_atom_normalized": 0.5950654166869409,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-769656",
+    "formula": "Ba2Ce2O5",
+    "formation_energy_per_atom": -3.35177787111111,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-769656.cif",
+    "formation_energy_per_atom_normalized": -1.5595243046982428,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228792",
+    "formula": "AsPPt",
+    "formation_energy_per_atom": -0.681210908908729,
+    "band_gap": 0.7984,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1228792.cif",
+    "formation_energy_per_atom_normalized": 0.4686909430959029,
+    "band_gap_normalized": 0.09378377108490345
+  },
+  {
+    "material_id": "mp-984353",
+    "formula": "AsAu3",
+    "formation_energy_per_atom": 0.150763255000001,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-984353.cif",
+    "formation_energy_per_atom_normalized": 1.1005502856599543,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183383",
+    "formula": "BaLa3",
+    "formation_energy_per_atom": 0.170599843749998,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183383.cif",
+    "formation_energy_per_atom_normalized": 1.115615577913022,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-631574",
+    "formula": "Ba2BeGa",
+    "formation_energy_per_atom": 0.38508136937499904,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-631574.cif",
+    "formation_energy_per_atom_normalized": 1.2785078426641843,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1233075",
+    "formula": "Ba2Y2Mg(Fe2O5)2",
+    "formation_energy_per_atom": -2.414284324473684,
+    "band_gap": 0.657299999999999,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-1233075.cif",
+    "formation_energy_per_atom_normalized": -0.847526166134232,
+    "band_gap_normalized": 0.07720950993750869
+  },
+  {
+    "material_id": "mp-2240937",
+    "formula": "Ba2YbMg(CuO2)4",
+    "formation_energy_per_atom": -1.8538661000000012,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-2240937.cif",
+    "formation_energy_per_atom_normalized": -0.4219053881845692,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2217552",
+    "formula": "Ba2MgTi2O6",
+    "formation_energy_per_atom": -2.9981285037878793,
+    "band_gap": 0.9963999999999991,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217552.cif",
+    "formation_energy_per_atom_normalized": -1.2909382518751373,
+    "band_gap_normalized": 0.11704177042710134
+  },
+  {
+    "material_id": "mp-1228845",
+    "formula": "AlNi4As3",
+    "formation_energy_per_atom": -0.338277886049107,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1228845.cif",
+    "formation_energy_per_atom_normalized": 0.729138254764291,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1042189",
+    "formula": "Ba2Sb3O8",
+    "formation_energy_per_atom": -2.249451882307691,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1042189.cif",
+    "formation_energy_per_atom_normalized": -0.722340886280209,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1104271",
+    "formula": "Ag3SbS3",
+    "formation_energy_per_atom": -0.17753357049106802,
+    "band_gap": 1.8371,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1104271.cif",
+    "formation_energy_per_atom_normalized": 0.8512187254753419,
+    "band_gap_normalized": 0.215794295916929
+  },
+  {
+    "material_id": "mp-35835",
+    "formula": "Ag(AuS)2",
+    "formation_energy_per_atom": -0.060644610677087006,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-35835.cif",
+    "formation_energy_per_atom_normalized": 0.9399923731497669,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-9247",
+    "formula": "Ba(CuAs)2",
+    "formation_energy_per_atom": -0.5093311849999991,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-9247.cif",
+    "formation_energy_per_atom_normalized": 0.5992284213738641,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-27758",
+    "formula": "AlTl2F5",
+    "formation_energy_per_atom": -2.910038026875,
+    "band_gap": 4.0814,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-27758.cif",
+    "formation_energy_per_atom_normalized": -1.224036185389294,
+    "band_gap_normalized": 0.47942019452144913
+  },
+  {
+    "material_id": "mp-13545",
+    "formula": "BaIrF6",
+    "formation_energy_per_atom": -2.771339213750001,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-13545.cif",
+    "formation_energy_per_atom_normalized": -1.1186986104051864,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228987",
+    "formula": "Al2(ZnS2)3",
+    "formation_energy_per_atom": -1.083664459845778,
+    "band_gap": 2.7522,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-1228987.cif",
+    "formation_energy_per_atom_normalized": 0.16303958138420857,
+    "band_gap_normalized": 0.32328619085655225
+  },
+  {
+    "material_id": "mp-10849",
+    "formula": "AsPdSe",
+    "formation_energy_per_atom": -0.38689818552083205,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-10849.cif",
+    "formation_energy_per_atom_normalized": 0.6922126003483665,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-379",
+    "formula": "AgSe",
+    "formation_energy_per_atom": -0.09097982345052101,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-379.cif",
+    "formation_energy_per_atom_normalized": 0.9169536918648691,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1080805",
+    "formula": "Ag2AsS4N",
+    "formation_energy_per_atom": 0.536835336542969,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1080805.cif",
+    "formation_energy_per_atom_normalized": 1.393760414301444,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1070916",
+    "formula": "AlBW",
+    "formation_energy_per_atom": -0.32112350250000005,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1070916.cif",
+    "formation_energy_per_atom_normalized": 0.7421664928774871,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-3813",
+    "formula": "Ba2ZrS4",
+    "formation_energy_per_atom": -2.173588482857141,
+    "band_gap": 0.6025,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-3813.cif",
+    "formation_energy_per_atom_normalized": -0.6647249172021631,
+    "band_gap_normalized": 0.07077244749330452
+  },
+  {
+    "material_id": "mp-15649",
+    "formula": "As2Ir",
+    "formation_energy_per_atom": -0.571072849166668,
+    "band_gap": 0.8155000000000001,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-15649.cif",
+    "formation_energy_per_atom_normalized": 0.552337485306958,
+    "band_gap_normalized": 0.09579241648263874
+  },
+  {
+    "material_id": "mp-1228866",
+    "formula": "AlInSb2",
+    "formation_energy_per_atom": -0.217249190000003,
+    "band_gap": 0.237599999999999,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1228866.cif",
+    "formation_energy_per_atom_normalized": 0.8210559075405381,
+    "band_gap_normalized": 0.027909599210637483
+  },
+  {
+    "material_id": "mp-1337126",
+    "formula": "Al(CuO2)3",
+    "formation_energy_per_atom": -0.7630633865,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1337126.cif",
+    "formation_energy_per_atom_normalized": 0.4065264493872582,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2231502",
+    "formula": "Ba6Mg(TiS5)2",
+    "formation_energy_per_atom": -1.965718738771929,
+    "band_gap": 0.1842,
+    "num_atoms": 19,
+    "cif_file": "val_cif\\mp-2231502.cif",
+    "formation_energy_per_atom_normalized": -0.5068541015754311,
+    "band_gap_normalized": 0.021636987266832684
+  },
+  {
+    "material_id": "mp-1262038",
+    "formula": "AlWF5",
+    "formation_energy_per_atom": -2.791011414999999,
+    "band_gap": 0.5218,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-1262038.cif",
+    "formation_energy_per_atom_normalized": -1.133639055298587,
+    "band_gap_normalized": 0.061293050791711705
+  },
+  {
+    "material_id": "mp-1228074",
+    "formula": "Ba3Mn2IrO9",
+    "formation_energy_per_atom": -2.306169035390805,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-1228074.cif",
+    "formation_energy_per_atom_normalized": -0.7654158573716582,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2224773",
+    "formula": "Ba2Mg(TiS3)2",
+    "formation_energy_per_atom": -1.8114717978787862,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2224773.cif",
+    "formation_energy_per_atom_normalized": -0.3897081914099452,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1178535",
+    "formula": "Ba3Y2O6",
+    "formation_energy_per_atom": -3.311430455454545,
+    "band_gap": 2.2132,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-1178535.cif",
+    "formation_energy_per_atom_normalized": -1.5288816566006844,
+    "band_gap_normalized": 0.259972748202791
+  },
+  {
+    "material_id": "mp-1234183",
+    "formula": "Ba2EuMg(CuO2)4",
+    "formation_energy_per_atom": -1.8923532299999999,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1234183.cif",
+    "formation_energy_per_atom_normalized": -0.4511352053037991,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1047109",
+    "formula": "AlCu(WO4)2",
+    "formation_energy_per_atom": -2.131150751666666,
+    "band_gap": 1.173999999999999,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1047109.cif",
+    "formation_energy_per_atom_normalized": -0.6324947373562598,
+    "band_gap_normalized": 0.13790349104919408
+  },
+  {
+    "material_id": "mp-2241339",
+    "formula": "Ba2MgCu(PO4)2",
+    "formation_energy_per_atom": -2.6455641960204073,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-2241339.cif",
+    "formation_energy_per_atom_normalized": -1.0231762691341162,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228827",
+    "formula": "AlV2Fe",
+    "formation_energy_per_atom": -0.133892152499999,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1228827.cif",
+    "formation_energy_per_atom_normalized": 0.8843630692261715,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1247860",
+    "formula": "Ag5Au3S4",
+    "formation_energy_per_atom": -0.042350291076388005,
+    "band_gap": 1.0997,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1247860.cif",
+    "formation_energy_per_atom_normalized": 0.9538863583923453,
+    "band_gap_normalized": 0.1291758680637128
+  },
+  {
+    "material_id": "mp-1215087",
+    "formula": "Ag3SI3",
+    "formation_energy_per_atom": 0.719940501785715,
+    "band_gap": 0.279999999999999,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-1215087.cif",
+    "formation_energy_per_atom_normalized": 1.5328232774879693,
+    "band_gap_normalized": 0.03289010007987585
+  },
+  {
+    "material_id": "mp-753809",
+    "formula": "BaCaI4",
+    "formation_energy_per_atom": -1.9450394541666642,
+    "band_gap": 3.7868,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-753809.cif",
+    "formation_energy_per_atom_normalized": -0.49114880717783854,
+    "band_gap_normalized": 0.4448151106516939
+  },
+  {
+    "material_id": "mp-1228753",
+    "formula": "AsPRu",
+    "formation_energy_per_atom": -0.5224170876587331,
+    "band_gap": 0.41429999999999906,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1228753.cif",
+    "formation_energy_per_atom_normalized": 0.5892900720722962,
+    "band_gap_normalized": 0.04866560165390207
+  },
+  {
+    "material_id": "mp-1253889",
+    "formula": "AlCr2O4",
+    "formation_energy_per_atom": -2.171012378571429,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1253889.cif",
+    "formation_energy_per_atom_normalized": -0.6627684435146881,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2229481",
+    "formula": "Ba4Mg(CuO2)4",
+    "formation_energy_per_atom": -1.9462286685294121,
+    "band_gap": 0.0,
+    "num_atoms": 17,
+    "cif_file": "val_cif\\mp-2229481.cif",
+    "formation_energy_per_atom_normalized": -0.4920519797017104,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1105900",
+    "formula": "BaHo(CoO3)2",
+    "formation_energy_per_atom": -2.171742365999999,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1105900.cif",
+    "formation_energy_per_atom_normalized": -0.6633228470006439,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2232718",
+    "formula": "Ba3MgNb2CoO9",
+    "formation_energy_per_atom": -2.779804843750001,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-2232718.cif",
+    "formation_energy_per_atom_normalized": -1.1251280016510152,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183192",
+    "formula": "AcYbTl2",
+    "formation_energy_per_atom": -0.378423713124995,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183192.cif",
+    "formation_energy_per_atom_normalized": 0.6986487071277571,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183348",
+    "formula": "Au3Br",
+    "formation_energy_per_atom": 0.170988886249999,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183348.cif",
+    "formation_energy_per_atom_normalized": 1.1159110439850994,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2230105",
+    "formula": "Ba2Tb2MgCo4O11",
+    "formation_energy_per_atom": -2.1360008736666662,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-2230105.cif",
+    "formation_energy_per_atom_normalized": -0.6361782590702967,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228890",
+    "formula": "AlInSb2",
+    "formation_energy_per_atom": -0.23747915500000202,
+    "band_gap": 0.3185,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1228890.cif",
+    "formation_energy_per_atom_normalized": 0.8056918578626742,
+    "band_gap_normalized": 0.037412488840858904
+  },
+  {
+    "material_id": "mp-6273",
+    "formula": "Ba4Na(SbO4)3",
+    "formation_energy_per_atom": -2.539544967568964,
+    "band_gap": 1.5158,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-6273.cif",
+    "formation_energy_per_atom_normalized": -0.942657855348582,
+    "band_gap_normalized": 0.17805290607527136
+  },
+  {
+    "material_id": "mp-1246981",
+    "formula": "Al2CrN3",
+    "formation_energy_per_atom": -1.151048021041668,
+    "band_gap": 0.0,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1246981.cif",
+    "formation_energy_per_atom_normalized": 0.11186379429386528,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-752689",
+    "formula": "Ba2Na2O3",
+    "formation_energy_per_atom": -2.137613086108374,
+    "band_gap": 2.2975,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-752689.cif",
+    "formation_energy_per_atom_normalized": -0.6374026859067086,
+    "band_gap_normalized": 0.26987501761969646
+  },
+  {
+    "material_id": "mp-1183086",
+    "formula": "Ac2CdHg",
+    "formation_energy_per_atom": -0.43368235062500504,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183086.cif",
+    "formation_energy_per_atom_normalized": 0.6566814347335005,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-29408",
+    "formula": "AlSeBr7",
+    "formation_energy_per_atom": -1.02974525359375,
+    "band_gap": 2.1939,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-29408.cif",
+    "formation_energy_per_atom_normalized": 0.20398959605043265,
+    "band_gap_normalized": 0.2577056805901424
+  },
+  {
+    "material_id": "mp-1228854",
+    "formula": "AlNi",
+    "formation_energy_per_atom": -0.438242119999999,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-1228854.cif",
+    "formation_energy_per_atom_normalized": 0.6532184271011583,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-862982",
+    "formula": "Ag2Br3",
+    "formation_energy_per_atom": -0.589244397666665,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-862982.cif",
+    "formation_energy_per_atom_normalized": 0.5385367410210592,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1206273",
+    "formula": "Ba3UO6",
+    "formation_energy_per_atom": -3.307360320999998,
+    "band_gap": 2.157199999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1206273.cif",
+    "formation_energy_per_atom_normalized": -1.5257905119568234,
+    "band_gap_normalized": 0.2533947281868157
+  },
+  {
+    "material_id": "mp-1392353",
+    "formula": "AlBiO3",
+    "formation_energy_per_atom": -1.688248212,
+    "band_gap": 0.641099999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1392353.cif",
+    "formation_energy_per_atom_normalized": -0.29612358585445797,
+    "band_gap_normalized": 0.07530658271860159
+  },
+  {
+    "material_id": "mp-552567",
+    "formula": "Ba2NiMoO6",
+    "formation_energy_per_atom": -2.44925213,
+    "band_gap": 2.3514,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-552567.cif",
+    "formation_energy_per_atom_normalized": -0.8740831622156509,
+    "band_gap_normalized": 0.2762063618850726
+  },
+  {
+    "material_id": "mp-9254",
+    "formula": "Al2Te5",
+    "formation_energy_per_atom": -0.40193999714285505,
+    "band_gap": 1.046099999999999,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-9254.cif",
+    "formation_energy_per_atom_normalized": 0.680788797044414,
+    "band_gap_normalized": 0.1228797631912793
+  },
+  {
+    "material_id": "mp-12814",
+    "formula": "Ba3SbN",
+    "formation_energy_per_atom": -0.9256129459999981,
+    "band_gap": 0.455499999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-12814.cif",
+    "formation_energy_per_atom_normalized": 0.2830749502238631,
+    "band_gap_normalized": 0.05350514495136952
+  },
+  {
+    "material_id": "mp-8094",
+    "formula": "Ba2Hg",
+    "formation_energy_per_atom": -0.38199362749999805,
+    "band_gap": 0.0,
+    "num_atoms": 3,
+    "cif_file": "val_cif\\mp-8094.cif",
+    "formation_energy_per_atom_normalized": 0.6959374645821932,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1516731",
+    "formula": "BaEuSnWO6",
+    "formation_energy_per_atom": -2.5257852090000013,
+    "band_gap": 0.1386,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1516731.cif",
+    "formation_energy_per_atom_normalized": -0.9322077327601856,
+    "band_gap_normalized": 0.0162805995395386
+  },
+  {
+    "material_id": "mp-1026543",
+    "formula": "BaMg14Nb",
+    "formation_energy_per_atom": 0.19021182,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1026543.cif",
+    "formation_energy_per_atom_normalized": 1.1305102837311554,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2215992",
+    "formula": "Ba2MgMn2O6",
+    "formation_energy_per_atom": -2.290048935532914,
+    "band_gap": 0.9737,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2215992.cif",
+    "formation_energy_per_atom_normalized": -0.7531731265993221,
+    "band_gap_normalized": 0.11437532302776865
+  },
+  {
+    "material_id": "mp-7592",
+    "formula": "AgF",
+    "formation_energy_per_atom": -1.122615552499999,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-7592.cif",
+    "formation_energy_per_atom_normalized": 0.13345739859019162,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-29564",
+    "formula": "Ba2Mg3Si4",
+    "formation_energy_per_atom": -0.30904385166666404,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-29564.cif",
+    "formation_energy_per_atom_normalized": 0.7513406241967769,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-33339",
+    "formula": "Ba3Ti3O8",
+    "formation_energy_per_atom": -3.316361045714285,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-33339.cif",
+    "formation_energy_per_atom_normalized": -1.532626291536624,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-560380",
+    "formula": "Ba4Ho(RuO4)3",
+    "formation_energy_per_atom": -2.524250893749999,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-560380.cif",
+    "formation_energy_per_atom_normalized": -0.9310424664968706,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1070400",
+    "formula": "Ba(NiAs)2",
+    "formation_energy_per_atom": -0.652689367000002,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1070400.cif",
+    "formation_energy_per_atom_normalized": 0.4903521959342042,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-12359",
+    "formula": "AgSbTe2",
+    "formation_energy_per_atom": -0.251622658749998,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-12359.cif",
+    "formation_energy_per_atom_normalized": 0.7949502923565546,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1519938",
+    "formula": "Ba2PrVO6",
+    "formation_energy_per_atom": -3.058658729166667,
+    "band_gap": 1.6605,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1519938.cif",
+    "formation_energy_per_atom_normalized": -1.3369091366360375,
+    "band_gap_normalized": 0.1950500399379787
+  },
+  {
+    "material_id": "mp-1183250",
+    "formula": "Ag3Hg",
+    "formation_energy_per_atom": 0.021212263125001,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1183250.cif",
+    "formation_energy_per_atom_normalized": 1.0021602056482408,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2217632",
+    "formula": "Ba2MgZnWO6",
+    "formation_energy_per_atom": -2.329948033181819,
+    "band_gap": 0.938299999999999,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217632.cif",
+    "formation_energy_per_atom_normalized": -0.7834752906603947,
+    "band_gap_normalized": 0.11021707466052708
+  },
+  {
+    "material_id": "mp-2230022",
+    "formula": "Ba2MgMn3Tl2Zn2O10",
+    "formation_energy_per_atom": -1.8824215597729892,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-2230022.cif",
+    "formation_energy_per_atom_normalized": -0.44359240062015465,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1048116",
+    "formula": "Ba2Co3O8",
+    "formation_energy_per_atom": -1.503479836923077,
+    "band_gap": 0.0,
+    "num_atoms": 13,
+    "cif_file": "val_cif\\mp-1048116.cif",
+    "formation_energy_per_atom_normalized": -0.15579756484650262,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1229121",
+    "formula": "AgBiPbS3",
+    "formation_energy_per_atom": -0.5514059090277761,
+    "band_gap": 0.068299999999999,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1229121.cif",
+    "formation_energy_per_atom_normalized": 0.5672739345447857,
+    "band_gap_normalized": 0.008022835126626769
+  },
+  {
+    "material_id": "mp-2217139",
+    "formula": "Ba2Mg(AgO2)2",
+    "formation_energy_per_atom": -1.7727507942592582,
+    "band_gap": 0.029599999999999002,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-2217139.cif",
+    "formation_energy_per_atom_normalized": -0.36030075431417113,
+    "band_gap_normalized": 0.0034769534370153415
+  },
+  {
+    "material_id": "mp-2232202",
+    "formula": "Ba2YMgNi3O8",
+    "formation_energy_per_atom": -2.093602715,
+    "band_gap": 0.0,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-2232202.cif",
+    "formation_energy_per_atom_normalized": -0.6039781333654496,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1246830",
+    "formula": "BaCoN2",
+    "formation_energy_per_atom": -0.426545865000001,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1246830.cif",
+    "formation_energy_per_atom_normalized": 0.6621013808217873,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1147589",
+    "formula": "Ba2CuSeO2",
+    "formation_energy_per_atom": -2.055166455390624,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1147589.cif",
+    "formation_energy_per_atom_normalized": -0.5747869507771576,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1095738",
+    "formula": "BaCdHg2",
+    "formation_energy_per_atom": 0.628576033749997,
+    "band_gap": 0.022799999999999,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1095738.cif",
+    "formation_energy_per_atom_normalized": 1.4634347132619578,
+    "band_gap_normalized": 0.002678193863646925
+  },
+  {
+    "material_id": "mp-1214475",
+    "formula": "Ba3Ta2ZnO9",
+    "formation_energy_per_atom": -3.216124539311112,
+    "band_gap": 3.348799999999999,
+    "num_atoms": 15,
+    "cif_file": "val_cif\\mp-1214475.cif",
+    "formation_energy_per_atom_normalized": -1.4564996811389312,
+    "band_gap_normalized": 0.39336559695531637
+  },
+  {
+    "material_id": "mp-2240727",
+    "formula": "Ba2YbMgNbO6",
+    "formation_energy_per_atom": -2.6881930811363652,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2240727.cif",
+    "formation_energy_per_atom_normalized": -1.0555516246344134,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-569529",
+    "formula": "Ba2Bi3",
+    "formation_energy_per_atom": -0.7661233980000051,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-569529.cif",
+    "formation_energy_per_atom_normalized": 0.40420246273177385,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-19197",
+    "formula": "Ba3CrO5",
+    "formation_energy_per_atom": -2.750318571666667,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-19197.cif",
+    "formation_energy_per_atom_normalized": -1.1027340652747841,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1214785",
+    "formula": "Ba2AuO4",
+    "formation_energy_per_atom": -1.504700687857142,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1214785.cif",
+    "formation_energy_per_atom_normalized": -0.1567247643943141,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-726134",
+    "formula": "BaBr2O7",
+    "formation_energy_per_atom": -0.782909636499999,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-726134.cif",
+    "formation_energy_per_atom_normalized": 0.39145381970553067,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1104423",
+    "formula": "Ba2YAg5S6",
+    "formation_energy_per_atom": -1.240946243095236,
+    "band_gap": 1.365799999999999,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1104423.cif",
+    "formation_energy_per_atom_normalized": 0.043588799770506455,
+    "band_gap_normalized": 0.1604332096039091
+  },
+  {
+    "material_id": "mp-2218072",
+    "formula": "Ba2NdMgRuO6",
+    "formation_energy_per_atom": -2.393913306590908,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2218072.cif",
+    "formation_energy_per_atom_normalized": -0.8320549910363199,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2217673",
+    "formula": "Ba3MgWO6",
+    "formation_energy_per_atom": -2.540858725909091,
+    "band_gap": 0.816199999999999,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2217673.cif",
+    "formation_energy_per_atom_normalized": -0.9436556152756221,
+    "band_gap_normalized": 0.09587464173283831
+  },
+  {
+    "material_id": "mp-1263325",
+    "formula": "AlNiF5",
+    "formation_energy_per_atom": -3.110630491428572,
+    "band_gap": 1.9441000000000002,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-1263325.cif",
+    "formation_energy_per_atom_normalized": -1.376380126192277,
+    "band_gap_normalized": 0.22836301273316736
+  },
+  {
+    "material_id": "mp-1093940",
+    "formula": "BaCaCd2",
+    "formation_energy_per_atom": 1.090228432500001,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1093940.cif",
+    "formation_energy_per_atom_normalized": 1.8140458185357689,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1077179",
+    "formula": "As2W",
+    "formation_energy_per_atom": -0.06157262666666401,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-1077179.cif",
+    "formation_energy_per_atom_normalized": 0.9392875729306013,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183062",
+    "formula": "AcDy3",
+    "formation_energy_per_atom": 0.07628107687499801,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183062.cif",
+    "formation_energy_per_atom_normalized": 1.043983312616347,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-12524",
+    "formula": "Al2W",
+    "formation_energy_per_atom": -0.058215970888887004,
+    "band_gap": 0.0,
+    "num_atoms": 9,
+    "cif_file": "val_cif\\mp-12524.cif",
+    "formation_energy_per_atom_normalized": 0.941836851988734,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1245423",
+    "formula": "Al2FeN3",
+    "formation_energy_per_atom": -0.9238134000000001,
+    "band_gap": 0.08170000000000001,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1245423.cif",
+    "formation_energy_per_atom_normalized": 0.2844416512607444,
+    "band_gap_normalized": 0.009596861344735237
+  },
+  {
+    "material_id": "mp-1228450",
+    "formula": "Ba4Bi(PbO4)3",
+    "formation_energy_per_atom": -2.151019652499999,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-1228450.cif",
+    "formation_energy_per_atom_normalized": -0.6475845696643185,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1205591",
+    "formula": "AlAg3F6",
+    "formation_energy_per_atom": -2.134454542500006,
+    "band_gap": 0.268099999999999,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1205591.cif",
+    "formation_energy_per_atom_normalized": -0.635003867079851,
+    "band_gap_normalized": 0.031492270826481115
+  },
+  {
+    "material_id": "mp-1048171",
+    "formula": "Ba2AlCr3O8",
+    "formation_energy_per_atom": -2.433640662142856,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-1048171.cif",
+    "formation_energy_per_atom_normalized": -0.8622267221426428,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183000",
+    "formula": "AgC8S4N4Cl",
+    "formation_energy_per_atom": 0.8842600724007931,
+    "band_gap": 0.000399999999999,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1183000.cif",
+    "formation_energy_per_atom_normalized": 1.657619046831884,
+    "band_gap_normalized": 4.6985857256848195e-05
+  },
+  {
+    "material_id": "mp-1228001",
+    "formula": "AlV",
+    "formation_energy_per_atom": -0.28638329500000004,
+    "band_gap": 0.0,
+    "num_atoms": 2,
+    "cif_file": "val_cif\\mp-1228001.cif",
+    "formation_energy_per_atom_normalized": 0.7685506351065683,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-2228487",
+    "formula": "Ba2SmMgCu3O7",
+    "formation_energy_per_atom": -2.063474589642857,
+    "band_gap": 0.0,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-2228487.cif",
+    "formation_energy_per_atom_normalized": -0.5810967287417599,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1228017",
+    "formula": "AlSiPt6",
+    "formation_energy_per_atom": -0.585195069374997,
+    "band_gap": 0.0,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1228017.cif",
+    "formation_energy_per_atom_normalized": 0.5416120840102918,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-3879",
+    "formula": "Ba2CuF6",
+    "formation_energy_per_atom": -3.391703464444444,
+    "band_gap": 0.8501000000000001,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-3879.cif",
+    "formation_energy_per_atom_normalized": -1.5898465914343576,
+    "band_gap_normalized": 0.09985669313536627
+  },
+  {
+    "material_id": "mp-867125",
+    "formula": "Al2RuPt",
+    "formation_energy_per_atom": -0.9900710087499961,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-867125.cif",
+    "formation_energy_per_atom_normalized": 0.23412099117203594,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-985292",
+    "formula": "AgBO3",
+    "formation_energy_per_atom": -0.546613989166666,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-985292.cif",
+    "formation_energy_per_atom_normalized": 0.5709132534856954,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-30364",
+    "formula": "BaAu5",
+    "formation_energy_per_atom": -0.44300406166667206,
+    "band_gap": 0.0,
+    "num_atoms": 6,
+    "cif_file": "val_cif\\mp-30364.cif",
+    "formation_energy_per_atom_normalized": 0.64960187569685,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1517693",
+    "formula": "BaDyMn4O12",
+    "formation_energy_per_atom": -1.880689594632822,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1517693.cif",
+    "formation_energy_per_atom_normalized": -0.4422770252127399,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-556632",
+    "formula": "Ba4PrMn3O12",
+    "formation_energy_per_atom": -2.624391536772987,
+    "band_gap": 0.0,
+    "num_atoms": 20,
+    "cif_file": "val_cif\\mp-556632.cif",
+    "formation_energy_per_atom_normalized": -1.0070962715419371,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-760515",
+    "formula": "Ba3Sr4O7",
+    "formation_energy_per_atom": -2.9288347089285702,
+    "band_gap": 2.4311,
+    "num_atoms": 14,
+    "cif_file": "val_cif\\mp-760515.cif",
+    "formation_energy_per_atom_normalized": -1.2383116997982455,
+    "band_gap_normalized": 0.285568293943523
+  },
+  {
+    "material_id": "mp-1147585",
+    "formula": "Ba3Fe2BrO5",
+    "formation_energy_per_atom": -2.287973905454547,
+    "band_gap": 0.0,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-1147585.cif",
+    "formation_energy_per_atom_normalized": -0.7515972036945077,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1026554",
+    "formula": "BaMg14Mo",
+    "formation_energy_per_atom": 0.22862071500000003,
+    "band_gap": 0.0,
+    "num_atoms": 16,
+    "cif_file": "val_cif\\mp-1026554.cif",
+    "formation_energy_per_atom_normalized": 1.1596806837220546,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1521988",
+    "formula": "BaCe4EuO12",
+    "formation_energy_per_atom": -3.116450393055555,
+    "band_gap": 0.0,
+    "num_atoms": 18,
+    "cif_file": "val_cif\\mp-1521988.cif",
+    "formation_energy_per_atom_normalized": -1.3808001663513803,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1147771",
+    "formula": "Al(CuN)3",
+    "formation_energy_per_atom": -0.082109512678568,
+    "band_gap": 0.0,
+    "num_atoms": 7,
+    "cif_file": "val_cif\\mp-1147771.cif",
+    "formation_energy_per_atom_normalized": 0.9236904259797519,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1183316",
+    "formula": "Ba3Mo",
+    "formation_energy_per_atom": 0.8903929474999991,
+    "band_gap": 0.0,
+    "num_atoms": 4,
+    "cif_file": "val_cif\\mp-1183316.cif",
+    "formation_energy_per_atom_normalized": 1.6622767809254597,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1182487",
+    "formula": "AuCClO",
+    "formation_energy_per_atom": -0.598513941250001,
+    "band_gap": 3.7403,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1182487.cif",
+    "formation_energy_per_atom_normalized": 0.5314968015992408,
+    "band_gap_normalized": 0.4393530047455716
+  },
+  {
+    "material_id": "mp-2240208",
+    "formula": "Ba2NdMgBiO6",
+    "formation_energy_per_atom": -2.535796300227272,
+    "band_gap": 1.6561,
+    "num_atoms": 11,
+    "cif_file": "val_cif\\mp-2240208.cif",
+    "formation_energy_per_atom_normalized": -0.9398108553036711,
+    "band_gap_normalized": 0.19453319550815204
+  },
+  {
+    "material_id": "mp-1229077",
+    "formula": "AlIn(CuS2)2",
+    "formation_energy_per_atom": -0.7876838114062531,
+    "band_gap": 0.7319999999999991,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-1229077.cif",
+    "formation_energy_per_atom_normalized": 0.38782797752387077,
+    "band_gap_normalized": 0.08598411878024705
+  },
+  {
+    "material_id": "mp-1013713",
+    "formula": "Ba3BiP",
+    "formation_energy_per_atom": -0.15086505492857002,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-1013713.cif",
+    "formation_energy_per_atom_normalized": 0.871472660563076,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1521272",
+    "formula": "Ba2TbHfO6",
+    "formation_energy_per_atom": -3.459529912666666,
+    "band_gap": 0.0,
+    "num_atoms": 10,
+    "cif_file": "val_cif\\mp-1521272.cif",
+    "formation_energy_per_atom_normalized": -1.641358737894292,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1047580",
+    "formula": "AlMo(WO4)2",
+    "formation_energy_per_atom": -2.217203130833333,
+    "band_gap": 2.3592,
+    "num_atoms": 12,
+    "cif_file": "val_cif\\mp-1047580.cif",
+    "formation_energy_per_atom_normalized": -0.6978489299322297,
+    "band_gap_normalized": 0.2771225861015834
+  },
+  {
+    "material_id": "mp-12056",
+    "formula": "Ba(POs)2",
+    "formation_energy_per_atom": -0.670666309857142,
+    "band_gap": 0.0,
+    "num_atoms": 5,
+    "cif_file": "val_cif\\mp-12056.cif",
+    "formation_energy_per_atom_normalized": 0.47669924877817915,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-1188260",
+    "formula": "Ba2CdP3O11",
+    "formation_energy_per_atom": -2.8147968393487393,
+    "band_gap": 0.0,
+    "num_atoms": 17,
+    "cif_file": "val_cif\\mp-1188260.cif",
+    "formation_energy_per_atom_normalized": -1.1517033693645353,
+    "band_gap_normalized": 0.0
+  },
+  {
+    "material_id": "mp-6070",
+    "formula": "AgCNO",
+    "formation_energy_per_atom": 0.080798767083332,
+    "band_gap": 2.3532,
+    "num_atoms": 8,
+    "cif_file": "val_cif\\mp-6070.cif",
+    "formation_energy_per_atom_normalized": 1.0474143623878143,
+    "band_gap_normalized": 0.276417798242729
+  }
+]

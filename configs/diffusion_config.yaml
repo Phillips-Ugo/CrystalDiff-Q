@@ -1,0 +1,21 @@
+# Configuration for E(3)-Equivariant Diffusion Model
+
+noise_schedule:
+  schedule_type: cosine  # linear or cosine
+  num_steps: 1000
+
+model:
+  num_elements: 118
+  dim: 256
+  num_layers: 6
+  max_atoms: 20
+  property_dim: 1  # Dimension of property condition (formation energy)
+  use_lattice: true
+
+training:
+  batch_size: 16
+  num_epochs: 200
+  learning_rate: 1e-4
+  weight_decay: 1e-5
+  use_property_condition: true  # Condition generation on target property
+  early_stopping_patience: 20

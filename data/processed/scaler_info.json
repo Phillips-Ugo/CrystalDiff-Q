@@ -1,0 +1,12 @@
+{
+  "formation_energy": {
+    "type": "standardization",
+    "mean": -1.2983399584396855,
+    "std": 1.3167078618045331
+  },
+  "band_gap": {
+    "type": "min_max",
+    "min": 0.0,
+    "max": 8.5132
+  }
+}
