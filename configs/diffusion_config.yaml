@@ -1,4 +1,5 @@
 # Configuration for E(3)-Equivariant Diffusion Model
+# Research-backed options: sign conditioning (Con-CDVAE-style), two-phase training (phase1 high dropout, phase2 low)
 
 noise_schedule:
   schedule_type: cosine  # linear or cosine
@@ -9,13 +10,28 @@ model:
   dim: 256
   num_layers: 6
   max_atoms: 20
-  property_dim: 1  # Dimension of property condition (formation energy)
+  # property_dim: 2 = [normalized_value, sign_bit] for explicit sign conditioning (negative vs positive formation energy)
+  property_dim: 2
   use_lattice: true
+  property_embed_dim: 256  # Increased property embedding dimension for stronger conditioning
 
 training:
   batch_size: 16
-  num_epochs: 200
+  num_epochs: 400
   learning_rate: 1e-4
   weight_decay: 1e-5
-  use_property_condition: true  # Condition generation on target property
-  early_stopping_patience: 20
+  use_property_condition: true
+  use_sign_condition: true
+  property_dropout: 0.25
+  phase_1_epochs: 80
+  phase_1_property_dropout: 0.5
+  phase_1_property_loss_weight: 0.0
+  phase_2_property_dropout: 0.1
+  property_loss_weight: 0.5
+  sign_loss_weight: 1.0
+  property_loss_cap: 5.0
+  property_loss_max_t: 200
+  coordinate_augmentation: true
+  use_robust_predictor: false
+  robust_predictor_path: results/predictor_robust_noisy/best_checkpoint.pt
+  early_stopping_patience: 40

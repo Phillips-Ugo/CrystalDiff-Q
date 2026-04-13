@@ -1,0 +1,132 @@
+[
+  {
+    "candidate_id": 0,
+    "cif_file": "cif_files\\candidate_000000.cif",
+    "formula": "Ba2 Al2 Cu1 Pb1 Se1",
+    "num_atoms": 7,
+    "predictions": {
+      "formation_energy": 0.7856609960931069,
+      "band_gap": 0.02243352122604847
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.2856609960931067
+  },
+  {
+    "candidate_id": 1,
+    "cif_file": "cif_files\\candidate_000001.cif",
+    "formula": "Ba2 Te1 Pd1 Au1 Se1 S1 O4",
+    "num_atoms": 11,
+    "predictions": {
+      "formation_energy": 0.9460475576583922,
+      "band_gap": 0.0367814339697361
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.4460475576583924
+  },
+  {
+    "candidate_id": 2,
+    "cif_file": "cif_files\\candidate_000002.cif",
+    "formula": "Ba1 Ca1 Al2 Tl1 Cu1 Ag1 S2 O1",
+    "num_atoms": 10,
+    "predictions": {
+      "formation_energy": 1.0757505199612878,
+      "band_gap": 0.038973789662122726
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.5757505199612876
+  },
+  {
+    "candidate_id": 3,
+    "cif_file": "cif_files\\candidate_000003.cif",
+    "formula": "Ba1 Al2 Si1 As1 Ir1 Se1 O3",
+    "num_atoms": 10,
+    "predictions": {
+      "formation_energy": 1.1231615953585312,
+      "band_gap": 0.039491113275289536
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.623161595358531
+  },
+  {
+    "candidate_id": 4,
+    "cif_file": "cif_files\\candidate_000004.cif",
+    "formula": "Ba2 V1 Fe1 Cu1 Ag1 Bi1 P1 S1 I1 O1",
+    "num_atoms": 11,
+    "predictions": {
+      "formation_energy": 1.1937797698797061,
+      "band_gap": 0.04504400119185448
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.693779769879706
+  },
+  {
+    "candidate_id": 5,
+    "cif_file": "cif_files\\candidate_000005.cif",
+    "formula": "Al1 Rh1 Pt1 Br1 Cl1 O3",
+    "num_atoms": 8,
+    "predictions": {
+      "formation_energy": 1.3042948483455652,
+      "band_gap": 0.05286479368805885
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.804294848345565
+  },
+  {
+    "candidate_id": 6,
+    "cif_file": "cif_files\\candidate_000006.cif",
+    "formula": "Ba1 Ac1 Al1 Ni1 As1 Ir1 Os1 O4 F1",
+    "num_atoms": 12,
+    "predictions": {
+      "formation_energy": 1.412834066386859,
+      "band_gap": 0.03779260441660881
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.912834066386859
+  },
+  {
+    "candidate_id": 7,
+    "cif_file": "cif_files\\candidate_000007.cif",
+    "formula": "Ag2 Se1 O1",
+    "num_atoms": 4,
+    "predictions": {
+      "formation_energy": 1.4713162701067823,
+      "band_gap": 0.04132887348532677
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.971316270106782
+  },
+  {
+    "candidate_id": 8,
+    "cif_file": "cif_files\\candidate_000008.cif",
+    "formula": "Ba2 V1 Fe1 Cu1 H1 Br1 N2 O2",
+    "num_atoms": 11,
+    "predictions": {
+      "formation_energy": 1.5473523644146379,
+      "band_gap": 0.039572302252054214
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 3.047352364414638
+  },
+  {
+    "candidate_id": 9,
+    "cif_file": "cif_files\\candidate_000009.cif",
+    "formula": "Ba1 Al1 Tl1 Bi1 Sb1 Ru1 S2 I2 N1 O2",
+    "num_atoms": 13,
+    "predictions": {
+      "formation_energy": 1.5508043124967037,
+      "band_gap": 0.04070208594202995
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 3.0508043124967035
+  }
+]

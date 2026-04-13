@@ -225,7 +225,8 @@ class PropertyLoss(nn.Module):
     def __init__(self,
                  loss_type: str = "mae",
                  formation_energy_weight: float = 1.0,
-                 bandgap_weight: float = 1.0):
+                 bandgap_weight: float = 1.0,
+                 sign_loss_weight: float = 0.0):
         """
         Initialize loss function.
         
@@ -233,12 +234,14 @@ class PropertyLoss(nn.Module):
             loss_type: Type of loss ('mae' or 'rmse').
             formation_energy_weight: Weight for formation energy loss.
             bandgap_weight: Weight for bandgap loss.
+            sign_loss_weight: Weight for sign-mismatch penalty (negative target -> pred should be negative).
         """
         super().__init__()
         
         self.loss_type = loss_type.lower()
         self.fe_weight = formation_energy_weight
         self.bg_weight = bandgap_weight
+        self.sign_loss_weight = sign_loss_weight
         
         if self.loss_type == "mae":
             self.criterion = nn.L1Loss(reduction='mean')
@@ -265,17 +268,39 @@ class PropertyLoss(nn.Module):
         total_loss = 0.0
         
         if "formation_energy" in predictions and "formation_energy" in targets:
-            fe_loss = self.criterion(
-                predictions["formation_energy"],
-                targets["formation_energy"]
-            )
+            pred_fe = predictions["formation_energy"]
+            targ_fe = targets["formation_energy"]
+            # Ensure shapes match
+            if pred_fe.dim() == 1 and targ_fe.dim() == 2:
+                pred_fe = pred_fe.unsqueeze(1)
+            elif pred_fe.dim() == 2 and targ_fe.dim() == 1:
+                targ_fe = targ_fe.unsqueeze(1)
+            fe_loss = self.criterion(pred_fe, targ_fe)
             total_loss += self.fe_weight * fe_loss
+            
+            # Sign-mismatch penalty: push pred toward same sign as target (reduces predictor bias toward positive)
+            if self.sign_loss_weight > 0:
+                pred_squeeze = pred_fe.squeeze()
+                targ_squeeze = targ_fe.squeeze()
+                if pred_squeeze.dim() == 0:
+                    pred_squeeze = pred_squeeze.unsqueeze(0)
+                    targ_squeeze = targ_squeeze.unsqueeze(0)
+                sign_penalty = torch.where(
+                    targ_squeeze < 0,
+                    F.relu(pred_squeeze),
+                    F.relu(-pred_squeeze)
+                ).mean()
+                total_loss += self.sign_loss_weight * sign_penalty
         
         if "band_gap" in predictions and "band_gap" in targets:
-            bg_loss = self.criterion(
-                predictions["band_gap"],
-                targets["band_gap"]
-            )
+            pred_bg = predictions["band_gap"]
+            targ_bg = targets["band_gap"]
+            # Ensure shapes match
+            if pred_bg.dim() == 1 and targ_bg.dim() == 2:
+                pred_bg = pred_bg.unsqueeze(1)
+            elif pred_bg.dim() == 2 and targ_bg.dim() == 1:
+                targ_bg = targ_bg.unsqueeze(1)
+            bg_loss = self.criterion(pred_bg, targ_bg)
             total_loss += self.bg_weight * bg_loss
         
         return total_loss

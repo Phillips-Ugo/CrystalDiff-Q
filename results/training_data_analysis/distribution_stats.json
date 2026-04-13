@@ -1,0 +1,25 @@
+{
+  "raw_formation_energy": {
+    "count": 3821,
+    "mean": -1.293994426727295,
+    "std": 1.3121694326400757,
+    "min": -5.153567790985107,
+    "max": 4.1422834396362305,
+    "median": -1.1915552616119385,
+    "negative_count": 3298,
+    "positive_count": 520,
+    "zero_count": 3,
+    "negative_percentage": 86.31248364302539,
+    "positive_percentage": 13.60900287882753
+  },
+  "normalized_formation_energy": {
+    "count": 3821,
+    "mean": 0.003300328506156802,
+    "std": 0.9965531826019287,
+    "min": -2.927929401397705,
+    "max": 4.1319899559021,
+    "median": 0.0810997411608696,
+    "negative_count": 1866,
+    "positive_count": 1955
+  }
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "candidate_id": 0,
+    "cif_file": "cif_files\\candidate_000000.cif",
+    "formula": "Ba1 As1 W1 N1",
+    "num_atoms": 4,
+    "predictions": {
+      "formation_energy": 2.0065579414367676,
+      "band_gap": 0.02210799977183342
+    },
+    "target_property": "formation_energy",
+    "target_value": 0.5,
+    "error": 1.5065579414367676
+  },
+  {
+    "candidate_id": 1,
+    "cif_file": "cif_files\\candidate_000001.cif",
+    "formula": "Ba1 Al1 B1 Te1 Os1 C1 N1",
+    "num_atoms": 7,
+    "predictions": {
+      "formation_energy": 2.096482515335083,
+      "band_gap": 0.01730232685804367
+    },
+    "target_property": "formation_energy",
+    "target_value": 0.5,
+    "error": 1.596482515335083
+  },
+  {
+    "candidate_id": 2,
+    "cif_file": "cif_files\\candidate_000002.cif",
+    "formula": "B1 As1 C1 N1",
+    "num_atoms": 4,
+    "predictions": {
+      "formation_energy": 2.395038604736328,
+      "band_gap": 0.016889892518520355
+    },
+    "target_property": "formation_energy",
+    "target_value": 0.5,
+    "error": 1.8950386047363281
+  }
+]

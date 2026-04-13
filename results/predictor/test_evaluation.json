@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "formation_energy_mae": 0.1308736354112625,
+    "formation_energy_rmse": 0.23689422011375427,
+    "formation_energy_r2": 0.9453177452087402,
+    "band_gap_mae": 0.050812218338251114,
+    "band_gap_rmse": 0.10307464003562927,
+    "band_gap_r2": 0.6647088527679443
+  },
+  "speed": {
+    "mean_time_ms": 0.97822368144989,
+    "std_time_ms": 0.3648193415732979,
+    "min_time_ms": 0.6485059857368469,
+    "max_time_ms": 1.5001818537712097
+  }
+}

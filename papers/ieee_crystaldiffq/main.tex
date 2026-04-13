@@ -1,0 +1,276 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{newtxmath}                        % Times-compatible math fonts (load after amsmath)
+\usepackage[scaled=0.85]{inconsolata}         % scaled monospace for \texttt and \url
+\usepackage{graphicx}
+\usepackage[caption=false,font=small,labelfont=bf,textfont=sf]{subfig}
+\usepackage{dblfloatfix}   % fixes figure* placement; do NOT also load placeins
+\usepackage{afterpage}     % for \afterpage{\clearpage} to flush floats cleanly
+\usepackage{textcomp}
+\usepackage{balance}
+\usepackage{booktabs}
+\usepackage{url}
+
+\graphicspath{{Crystall_diff_results/}}
+
+% Tighten float/caption spacing;
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{0pt}
+
+\begin{document}
+
+\title{CrystalDiff-Q: Property-Guided Diffusion for Inorganic Crystal Structure Candidates}
+
+\author{\IEEEauthorblockN{Ogwumike Ugochukwu Belusochim Phillips}
+\IEEEauthorblockA{\textit{Department of Computer Science} \\
+\textit{Illinois Institute of Technology}\\
+Chicago, IL \\
+{\small\url{bogwumike@hawk.illinoistech.edu}}}
+}
+
+\maketitle
+
+\begin{abstract}
+We present CrystalDiff-Q, a pipeline for generating three-dimensional inorganic crystal structure candidates whose predicted formation energy can be steered toward user-specified targets. A transformer surrogate predicts formation energy and band gap from structure, and a denoising diffusion model generates fractional coordinates and lattice parameters conditioned on normalized targets. Training combines a two-phase curriculum, classifier-free-style property dropout, auxiliary property alignment on one-step denoised estimates, sign conditioning for negative versus nonnegative formation energy, and periodic coordinate augmentation on the fractional torus. At sampling time we combine surrogate gradients with optional DRaFT-style reward fine-tuning. On an internal corpus of about $4.8 \times 10^3$ structures derived from the Materials Project, we report multi-target control on five hundred accepted candidates (five targets): aggregate mean absolute error of about $0.13$~eV/atom between surrogate prediction and target, $94\%$ within $0.3$~eV/atom, $100\%$ negative predicted formation energy on the surrogate, and $99\%$ unique reduced formulas. Post-hoc structural and compositional novelty against the training set---using \textsf{pymatgen} \texttt{StructureMatcher} within each reduced formula and reduced-formula membership tests---yields $100\%$ structural novelty and $82\%$ compositional novelty on that batch. We relate these outcomes to public benchmarks and stress that generation metrics are surrogate-consistent unless validated by DFT or experiment.
+\end{abstract}
+
+\begin{IEEEkeywords}
+crystal structure generation, diffusion models, materials informatics, formation energy, transformer, property conditioning
+\end{IEEEkeywords}
+
+% ---------------------------------------------------------------
+\section{Introduction}
+% ---------------------------------------------------------------
+Discovery of stable inorganic solids remains costly because ranking candidates still leans on accurate total-energy modeling or experiment. Machine learning can compress search by predicting properties from structure or by proposing structures that satisfy constraints. Denoising diffusion models are attractive for continuous geometry, yet conditioning \emph{periodic} crystals on scalar thermodynamic targets is difficult for three intertwined reasons: fractional coordinates live on a torus with gauge freedom; composition and lattice degrees of freedom couple nonlinearly to energy; and evaluation loops are dominated by the choice of property oracle (surrogate versus DFT).
+
+This paper describes CrystalDiff-Q, a system that couples a structure-to-property transformer with a diffusion generator over lattice parameters and fractional coordinates. Conditioning includes normalized formation energy and an explicit sign bit for negative versus nonnegative energy. A differentiable surrogate enables gradient-based guidance at sampling and optional direct fine-tuning of the diffusion model on surrogate reward (DRaFT-style~\cite{clark2024draft}). We highlight implementation choices that stabilized sampling: periodic wrapping and recentering, composition sampling aligned with training marginals, and light pairwise repulsion in fractional space to mitigate unphysical close contacts.
+
+\textbf{Contributions.} (1)~An end-to-end recipe for scalar formation-energy--guided crystal candidate generation with diffusion and a learned surrogate. (2)~Empirical evaluation on five hundred structures across five targets, including uniqueness, threshold success rates, and training-set novelty diagnostics. (3)~Explicit positioning relative to Matbench-scale property prediction and crystal diffusion baselines, separating surrogate-consistent generation metrics from claims of DFT-level accuracy.
+
+% ---------------------------------------------------------------
+\section{Related Work}
+\label{sec:related}
+% ---------------------------------------------------------------
+
+\textbf{Materials data and benchmarks.}
+The Materials Project supports large-scale relaxed structures and labels for machine learning \cite{jain2013materials}. Matbench standardizes property prediction splits and leaderboard evaluation \cite{dunn2020matbench}. CrystalDiff-Q trains on a modest internal MP-derived subset; we do \emph{not} claim an official Matbench submission without retraining on prescribed splits.
+
+\textbf{Diffusion and reward fine-tuning.}
+Denoising diffusion models learn a reverse process from noise to data \cite{ho2020ddpm}. Classifier-free guidance improves controllability by blending conditional and unconditional score estimates \cite{ho2022classifier}. Differentiable surrogates enable direct fine-tuning on rewards, as in DRaFT \cite{clark2024draft}. Analogous property-targeted diffusion and fine-tuning appear in molecular generation; periodic crystals add lattice equivariance and minimum-image bookkeeping absent in small-molecule pipelines.
+
+\textbf{Crystal generative models.}
+Crystal VAE and diffusion models generate periodic structures, often emphasizing reconstruction, unconditional generation, or conditioning on composition or other inputs \cite{xie2021cdvae,jiao2023diffcsp}. Large discovery campaigns combine generative search with filters and first-principles verification \cite{merchant2023december}. CrystalDiff-Q targets \emph{continuous} formation-energy steering with a lightweight surrogate rather than powder-diffraction conditioning or million-scale campaigns.
+
+% ---------------------------------------------------------------
+\section{Problem Formulation}
+\label{sec:problem}
+% ---------------------------------------------------------------
+
+\textbf{Representation.}
+A periodic crystal is specified by a lattice matrix $\mathbf{L} \in \mathbb{R}^{3 \times 3}$, species $\{Z_i\}_{i=1}^N$, and fractional coordinates $\mathbf{x}_i \in [0,1)^3$, with periodic identification $\mathbf{x}_i \equiv \mathbf{x}_i + \mathbf{m}$ for $\mathbf{m} \in \mathbb{Z}^3$. Formation energy per atom $E_f$ (eV/atom) and band gap $E_g$ are z-score normalized to $\tilde{y}_f, \tilde{y}_g$ using dataset statistics. A binary sign feature $s$ encodes $E_f < 0$ versus $E_f \geq 0$ in the training distribution.
+
+\textbf{Surrogate.}
+A transformer $g_\phi$ maps $(\mathbf{L}, \{\mathbf{x}_i\}, \{Z_i\})$ to $(\hat{\tilde{y}}_f, \hat{\tilde{y}}_g)$ and is trained with mean squared error on the processed splits.
+
+\textbf{Generator.}
+A diffusion model $p_\theta$ learns to denoise latent variables corresponding to lattice parameters and fractional coordinates, conditioned on $(\tilde{y}_f, s)$ (and optionally $\tilde{y}_g$ where used). Training minimizes a standard noise-prediction loss plus auxiliary terms: regression of $\tilde{y}_f$ (and sign) from a one-step denoised structure, with coordinates wrapped to the unit cell. A two-phase curriculum varies property dropout and auxiliary weights.
+
+\textbf{Sampling.}
+Reverse diffusion produces a candidate $(\mathbf{L}, \{\mathbf{x}_i\})$. Gradients $\nabla_{\mathbf{x}} \hat{\tilde{y}}_f$ (and related variables) from $g_\phi$ implement guidance toward a user target in normalized space, mapped back to eV/atom for reporting. Optional DRaFT-style updates further increase surrogate reward.
+
+\textbf{Evaluation caveat.}
+Unless stated otherwise, ``error versus target'' is computed with the \emph{same} $g_\phi$ used for guidance---a deliberate, clearly labeled protocol that measures controllability under a fixed oracle, not independent DFT confirmation.
+
+% ---------------------------------------------------------------
+\section{Implementation}
+% ---------------------------------------------------------------
+
+\subsection{Dataset and Preprocessing}
+Structures and labels come from tabular exports compatible with the Materials Project pipeline, with train, validation, and test splits ($\sim\!4.8 \times 10^3$ entries). Formation energy and band gap are z-score normalized using stored statistics. Generation-time compositions are drawn from empirical element distributions stratified by formation-energy bins so marginals track the training distribution.
+
+Figure~\ref{fig:train_fe} summarizes the training-split formation-energy distribution (raw and normalized), sign fractions, and empirical CDF, motivating the multi-target evaluation grid and stratified composition sampling.
+
+\begin{figure*}[tp]
+\centering
+\includegraphics[width=\textwidth]{formation_energy_distribution.png}
+\caption{Training split: formation energy per atom (raw and $z$-scored), sign fraction, and empirical CDF.}
+\label{fig:train_fe}
+\end{figure*}
+
+\subsection{Property Predictor}
+The surrogate is a transformer encoder over atoms with learned element embeddings and distance-aware attention, outputting normalized formation energy and band gap. It is trained with mean squared error and serves as both a diffusion training auxiliary head and the guidance network at sampling.
+
+Figure~\ref{fig:train_curves} plots training dynamics for the surrogate, diffusion, and DRaFT stages (one Colab run, March~2026; CSV extracts under \texttt{results/training\_curves/}).
+
+\begin{figure*}[tp]
+\centering
+\subfloat[Transformer surrogate: train/val MSE on normalized targets and val formation-energy MAE.]%
+  {\includegraphics[width=\textwidth]{pub_train_01_predictor.pdf}\label{fig:train_pred}}\\[0.6ex]
+\subfloat[Diffusion: validation noise MSE. Phase~2 turns on weighted property and sign terms; total
+  validation loss is dominated by those terms, so we plot the noise sub-objective for a comparable scale.]%
+  {\includegraphics[width=\textwidth]{pub_train_02_diffusion.pdf}\label{fig:train_diff}}\\[0.6ex]
+\subfloat[DRaFT: mean batch reward per epoch (best checkpoint at epoch~14 in this run).]%
+  {\includegraphics[width=\textwidth]{pub_train_03_draft.pdf}\label{fig:train_draft}}
+\caption{Training curves from Colab logs (Mar.\ 2026).
+  Reproduce with \texttt{python scripts/plot\_colab\_training\_curves.py}.}
+\label{fig:train_curves}
+\end{figure*}
+
+\subsection{Diffusion Model and Training}
+The generator uses a cosine noise schedule with $T = 1000$ steps. The backbone is an equivariant-style graph network with atom and edge updates, lattice conditioning, and FiLM modulation from embedded continuous properties plus the sign bit. The total objective combines noise prediction with auxiliary property regression on one-step denoised coordinates (clamped/wrapped on the torus), sign-related terms, and capped loss weights at moderate noise. Phase~1 uses high property dropout and zero auxiliary property loss; phase~2 reduces dropout and enables property and sign losses. Random periodic translation of fractional coordinates during training reinforces torus geometry. Optimization uses AdamW (batch size $16$, learning rate $10^{-4}$, weight decay $10^{-5}$), up to 400 epochs with early stopping. Figure~\ref{fig:train_diff} shows validation noise loss for the run used in this paper (early stopping at epoch~98; best validation noise loss at epoch~58).
+
+\subsection{Sampling, Guidance, and DRaFT}
+We sample initial noise and run reverse diffusion. Classifier-free-style guidance combines network outputs with surrogate gradients with respect to generated coordinates to move predictions toward the target formation energy, with optional short iterative refinement. After the main checkpoint, we optionally apply DRaFT-style fine-tuning \cite{clark2024draft} to increase average surrogate reward while monitoring stability.
+
+\subsection{Candidate Assembly and Post-Processing}
+Lattice lengths and angles for unrelated cells may be drawn from empirical training marginals. Fractional coordinates are wrapped modulo one, recentered to reduce boundary artifacts, optionally refined with a few steps of fractional pairwise repulsion under minimum-image convention, then clamped slightly inside the unit cell. Validity uses \textsf{pymatgen} \cite{ong2013pymatgen} structure construction and project distance heuristics.
+
+% ---------------------------------------------------------------
+\section{Experimental Evaluation}
+% ---------------------------------------------------------------
+
+\subsection{Metrics}
+\textbf{Property control.} Per target we report MAE and RMSE between surrogate-predicted and target formation energy (eV/atom), fraction of candidates with negative predicted formation energy, and success rates below fixed error thresholds.
+
+\textbf{Diversity.} Uniqueness is the fraction of distinct reduced formulas among accepted candidates.
+
+\textbf{Novelty.} \emph{Compositional} novelty: reduced formula absent from training metadata. \emph{Structural} novelty: no training structure with the same reduced formula matches the candidate under \textsf{pymatgen} \texttt{StructureMatcher} (default tolerances), comparing only within the same reduced-formula cohort for efficiency.
+
+\textbf{Predictor quality.} Held-out MAE for formation energy and band gap contextualizes $g_\phi$; these are internal to our split and corpus size.
+
+\subsection{Protocols}
+We evaluate five targets from $-3.0$ to $-0.5$~eV/atom with one hundred accepted candidates each ($500$ total), scored with the same $g_\phi$. All reported candidates pass project validity filters. Metrics are point estimates from the trained pipeline; reporting confidence intervals over random seeds and checkpoints is important for stronger claims and is left as a straightforward extension.
+
+\subsection{Reproducibility and Artifacts}
+Training and evaluation are driven by versioned configuration files (architecture, schedule, loss weights, guidance hyperparameters) and fixed data preprocessing. A public code release should bundle configs, environment specifications, split definitions, and scripts for generation, evaluation, and novelty checking (\texttt{scripts/validation/novelty\_check.py}) to reproduce tables and figures. Until release, interested readers may request artifacts corresponding to the stated commit or checkpoint identifiers in supplementary material.
+
+\subsection{Baselines and External Comparison}
+\textbf{Internal evolution.} Table~\ref{tab:evolution} contrasts an earlier single-target checkpoint with the current multi-target system under the same surrogate and acceptance protocol where applicable.
+
+\textbf{External baselines.} Crystal diffusion models such as CDVAE and DiffCSP \cite{xie2021cdvae,jiao2023diffcsp} target different task definitions (e.g., composition-conditional reconstruction or structure prediction) than scalar energy steering on accepted candidates; we cite them for positioning rather than as numerically matched competitors. Matbench leaderboards \cite{dunn2020matbench,xie2018cgcnn} benchmark \emph{property prediction} at scale, not our generative steering metric. A stronger paper would add (i)~Matbench-official predictor numbers after retraining $g_\phi$ on prescribed splits, (ii)~a generative baseline matched on composition sampler and validity filters, and (iii)~DFT or force-field relaxation on a stratified subset of candidates.
+
+% ---------------------------------------------------------------
+\section{Results}
+% ---------------------------------------------------------------
+
+\subsection{Internal Predictor Performance}
+On the internal split, the transformer achieves formation-energy MAE $\approx 0.13$~eV/atom and band-gap MAE $\approx 0.05$~eV (normalized targets mapped to physical units for reporting). This is usable for guidance but not competitive with large graph networks on full Matbench training data \cite{dunn2020matbench,xie2018cgcnn}; it bounds how literally one should treat surrogate ``thermodynamic'' labels.
+
+\begin{table}[!t]
+\caption{Internal evolution of conditional generation (same surrogate family for scoring).}
+\label{tab:evolution}
+\centering
+\small
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Configuration & $N$ & Aggr.\ MAE & Neg.\ FE & Uniq. \\
+\midrule
+Single-target ckpt.\ @ $-1.5$~eV/atom & 50  & ${\sim}1.0$ & $80\%$  & {---} \\
+Multi-target + curriculum + DRaFT      & 500 & $0.127$     & $100\%$ & $99\%$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Conditional Generation: Tabulated Metrics}
+Table~\ref{tab:gen} summarizes per-target steering. Aggregate MAE is $0.127$~eV/atom; $94\%$ of candidates lie within $0.3$~eV/atom of target; all are within $0.5$~eV/atom. Every candidate has negative predicted formation energy on $g_\phi$. Uniqueness of reduced formulas is $99\%$. MAE is comparatively higher near $-2.0$~eV/atom, consistent with lower training density in that band (Fig.~\ref{fig:train_fe}).
+
+\begin{table*}[tp]
+\caption{Formation energy steering accuracy by target (one hundred candidates each).}
+\label{tab:gen}
+\centering
+\small
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Target (eV/atom) & MAE & RMSE & Best err. & Neg.\ FE & ${<}0.1$~eV & ${<}0.3$~eV \\
+\midrule
+$-3.0$ & 0.105 & 0.122 & 0.004 & $100\%$ & $50\%$ & $100\%$ \\
+$-2.0$ & 0.192 & 0.223 & 0.005 & $100\%$ & $28\%$ & $79\%$  \\
+$-1.5$ & 0.164 & 0.187 & 0.002 & $100\%$ & $27\%$ & $93\%$  \\
+$-1.0$ & 0.099 & 0.113 & 0.002 & $100\%$ & $49\%$ & $100\%$ \\
+$-0.5$ & 0.073 & 0.084 & 0.001 & $100\%$ & $71\%$ & $100\%$ \\
+\midrule
+Aggregate (500) & 0.127 & 0.154 & {---} & $100\%$ & $45\%$ & $94\%$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Structural and Compositional Novelty}
+On the same five-hundred-candidate batch, we run the training-set novelty pipeline: compositional novelty checks reduced formulas against training metadata; structural novelty uses \texttt{StructureMatcher} only against training structures that share the candidate's reduced formula. We obtain $100\%$ structural novelty ($500/500$) and $82\%$ compositional novelty ($410/500$). These definitions are conservative for structure (same-formula only) and do not assess thermodynamic stability on the hull; they indicate that the generator is not trivially replaying training structures at identical composition.
+
+\subsection{Conditional Generation: Figures}
+Figure~\ref{fig:gen_errors} shows parity, error histogram, and per-target MAE. Figure~\ref{fig:composition_stats} summarizes composition and cell-size statistics.
+
+\begin{figure*}[!tp]
+\centering
+\subfloat[Predicted vs.\ target formation energy]{%
+  \includegraphics[width=\textwidth]{pub_v11_01_parity.pdf}\label{fig:parity}}\\[-0.5ex]
+\subfloat[Absolute error distribution]{%
+  \includegraphics[width=0.496\textwidth]{pub_v11_02_error_hist.pdf}\label{fig:errhist}}
+\hfill
+\subfloat[MAE by formation-energy target]{%
+  \includegraphics[width=0.496\textwidth]{pub_v11_03_mae_by_target.pdf}\label{fig:maetarget}}
+\caption{Conditional generation on five hundred candidates (five targets).
+  \textbf{(a)}~Surrogate prediction vs.\ target formation energy.
+  \textbf{(b)}~$|E_{\mathrm{pred}} - E_{\mathrm{target}}|$ (eV/atom).
+  \textbf{(c)}~Per-target MAE (eV/atom).}
+\label{fig:gen_errors}
+\end{figure*}
+
+\begin{figure*}[!tp]
+\centering
+\subfloat[Element count per formula]{%
+  \includegraphics[width=0.327\textwidth]{pub_v11_04_element_count.pdf}\label{fig:elemcount}}
+\hfill
+\subfloat[Frequency of top elements]{%
+  \includegraphics[width=0.327\textwidth]{pub_v11_05_top_elements.pdf}\label{fig:topelem}}
+\hfill
+\subfloat[Atoms per unit cell]{%
+  \includegraphics[width=0.327\textwidth]{pub_v11_06_atoms_per_cell.pdf}\label{fig:atoms}}
+\caption{Composition and size statistics (same batch as Fig.~\ref{fig:gen_errors}).}
+\label{fig:composition_stats}
+\end{figure*}
+
+% Flush all pending figures before Discussion to prevent them sandwiching references
+\afterpage{\clearpage}
+
+\subsection{Context Versus Public Benchmarks}
+Matbench-scale models achieve much lower formation-energy prediction error than our internal $g_\phi$ when trained on official data volumes \cite{dunn2020matbench,xie2018cgcnn}. Generation metrics here measure agreement between diffusion output and the \emph{same} surrogate. Crystal diffusion baselines emphasize different conditioning and tasks \cite{xie2021cdvae,jiao2023diffcsp}. CrystalDiff-Q is best read as a case study in coupling diffusion with a differentiable property head for targeted exploration, with a roadmap toward DFT validation and standardized predictive evaluation.
+
+% ---------------------------------------------------------------
+\section{Discussion}
+\label{sec:discussion}
+% ---------------------------------------------------------------
+
+\textbf{Interpretation.}
+The strongest empirical pattern is consistent multi-target steering under a fixed surrogate, coupled with high reduced-formula uniqueness and substantial compositional novelty. Residual error concentrates where training data are sparser, which is expected if $g_\phi$ and $p_\theta$ both reflect data density.
+
+\textbf{Limitations.}
+Surrogate-consistent metrics can overstate physical fidelity: a self-consistent oracle can reward artifacts the surrogate misprices. Single-seed point estimates omit uncertainty. Structural novelty against training does not imply novelty relative to the Materials Project as a whole or to experimentally known phases.
+
+\textbf{Engineering sensitivities.}
+Internal development suggests that removing auxiliary property alignment or sampling-time guidance noticeably degrades target adherence, while periodic augmentation and light repulsion reduce invalid contacts; a full factorial ablation table is a priority for a journal revision.
+
+\textbf{Path to stronger publication.}
+Priorities for a top-tier computational materials submission: (1)~DFT (or a single consistent force field) on a stratified subset with energy above hull; (2)~Matbench-official evaluation of $g_\phi$; (3)~a matched generative baseline; (4)~variance across seeds; (5)~public code and frozen checkpoints.
+
+% \balance goes at the start of the last text section for correct IEEEtran column balancing
+\balance
+\section{Conclusion}
+CrystalDiff-Q combines a transformer surrogate with a property-conditioned diffusion model, curriculum training with sign and auxiliary energy losses, periodic augmentation, and sampling-time guidance with optional DRaFT fine-tuning. On five hundred candidates across five formation-energy targets, we report strong surrogate-measured control, high reduced-formula uniqueness, and favorable training-set novelty under explicit definitions. The main scientific caveat is the absence of independent energy confirmation; addressing that gap, together with standardized predictor benchmarks and matched baselines, is the critical next step (Section~\ref{sec:discussion}).
+
+\section*{Acknowledgment}
+The author thanks Shouvik Roy (Illinois Institute of Technology) for advising this work. Optional DRaFT-style fine-tuning of the diffusion model follows the direct reward fine-tuning idea of Clark \emph{et al.}~\cite{clark2024draft}.
+
+\section*{Data and Code Availability}
+Processed splits derived from the Materials Project and trained model weights used for this study will be released with the CrystalDiff-Q repository upon publication, including configuration files and scripts to reproduce Tables~\ref{tab:evolution} and \ref{tab:gen}, Figs.~\ref{fig:train_fe}--\ref{fig:composition_stats}, Fig.~\ref{fig:train_curves}, and novelty statistics. Training-curve CSVs live in \texttt{results/training\_curves/}. Until then, reproducibility metadata (commit hash, checkpoint names, environment) may be listed in supplementary material.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

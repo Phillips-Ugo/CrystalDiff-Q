@@ -4,9 +4,14 @@ Training script for transformer property predictor.
 
 import argparse
 import json
+import sys
 import time
 from pathlib import Path
 from typing import Dict, Optional
+
+# Add project root to path
+project_root = Path(__file__).parent.parent
+sys.path.insert(0, str(project_root))
 
 import torch
 import torch.nn as nn
@@ -15,6 +20,7 @@ import numpy as np
 from tqdm import tqdm
 
 from models.predictor.transformer_predictor import TransformerPredictor, PropertyLoss
+from device_utils import get_device_from_args
 
 
 class CrystalDataset(Dataset):
@@ -105,6 +111,10 @@ def compute_metrics(predictions: Dict[str, torch.Tensor],
         
         pred = predictions[prop_name].cpu().numpy()
         targ = targets[prop_name].cpu().numpy()
+        
+        # Flatten arrays to 1D
+        pred = pred.flatten()
+        targ = targ.flatten()
         
         # Remove invalid values
         valid_mask = ~(np.isnan(pred) | np.isnan(targ))
@@ -258,7 +268,9 @@ def main():
     parser.add_argument("--output-dir", type=str, default="results/predictor",
                        help="Output directory for checkpoints and logs")
     parser.add_argument("--device", type=str, default=None,
-                       help="Device to use (cuda/cpu). Auto-detect if not specified")
+                       help="Device: cuda | dml | cpu. Auto: cuda > dml (Qualcomm/AMD/Intel) > cpu. Use dml for Adreno/Snapdragon GPU.")
+    parser.add_argument("--batch-size", type=int, default=None,
+                       help="Override config batch size (e.g. 8 or 16 for GPU stability on DirectML)")
     
     args = parser.parse_args()
     
@@ -268,6 +280,12 @@ def main():
         import yaml
         with open(config_path, "r") as f:
             config = yaml.safe_load(f)
+        
+        # Convert string scientific notation to float
+        if isinstance(config["training"]["learning_rate"], str):
+            config["training"]["learning_rate"] = float(config["training"]["learning_rate"])
+        if isinstance(config["training"]["weight_decay"], str):
+            config["training"]["weight_decay"] = float(config["training"]["weight_decay"])
     else:
         # Default config
         config = {
@@ -289,15 +307,17 @@ def main():
                 "weight_decay": 1e-5,
                 "loss_type": "mae",
                 "use_normalized": True,
+                "sign_loss_weight": 0.5,
                 "early_stopping_patience": 10
             }
         }
     
-    # Device
-    if args.device is None:
-        device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    else:
-        device = torch.device(args.device)
+    if args.batch_size is not None:
+        config["training"]["batch_size"] = args.batch_size
+        print(f"Using batch size: {config['training']['batch_size']}")
+    
+    # Device: cuda > dml (Adreno/AMD/Intel on Windows) > cpu. Use --device dml for Qualcomm GPU.
+    device = get_device_from_args(args.device)
     print(f"Using device: {device}")
     
     # Create output directory
@@ -323,7 +343,10 @@ def main():
     print(f"Model parameters: {sum(p.numel() for p in model.parameters()):,}")
     
     # Loss and optimizer
-    criterion = PropertyLoss(loss_type=config["training"]["loss_type"])
+    criterion = PropertyLoss(
+        loss_type=config["training"]["loss_type"],
+        sign_loss_weight=config["training"].get("sign_loss_weight", 0.0)
+    )
     optimizer = torch.optim.AdamW(
         model.parameters(),
         lr=config["training"]["learning_rate"],
@@ -332,7 +355,7 @@ def main():
     
     # Learning rate scheduler
     scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
-        optimizer, mode="min", factor=0.5, patience=5, verbose=True
+        optimizer, mode="min", factor=0.5, patience=5
     )
     
     # Training loop

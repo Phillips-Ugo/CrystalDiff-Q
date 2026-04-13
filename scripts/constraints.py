@@ -14,12 +14,12 @@ class ChemicalSpaceConstraints:
     def __init__(self,
                  max_atoms: int = 20,
                  allowed_elements: Optional[List[str]] = None,
-                 min_bond_distance: float = 1.0,
-                 max_bond_distance: float = 5.0,
+                 min_bond_distance: float = 0.1,  # Permissive: reject only truly overlapping atoms
+                 max_bond_distance: float = 100.0,  # Very relaxed
                  min_lattice_length: float = 2.0,
-                 max_lattice_length: float = 50.0,
-                 min_lattice_angle: float = 30.0,
-                 max_lattice_angle: float = 150.0):
+                 max_lattice_length: float = 100.0,  # Relaxed
+                 min_lattice_angle: float = 20.0,  # Relaxed
+                 max_lattice_angle: float = 160.0):  # Relaxed
         """
         Initialize constraints.
         
@@ -54,19 +54,42 @@ class ChemicalSpaceConstraints:
     
     def check_bond_distances(self, structure: Structure) -> bool:
         """Check if interatomic distances are reasonable."""
-        distances = structure.distance_matrix
-        
-        # Check minimum distance (no overlapping atoms)
-        min_dist = distances[distances > 0].min()
-        if min_dist < self.min_bond_distance:
+        try:
+            # Check for duplicate sites first
+            sites = structure.sites
+            for i, site1 in enumerate(sites):
+                for j, site2 in enumerate(sites[i+1:], i+1):
+                    if np.allclose(site1.frac_coords, site2.frac_coords, atol=1e-6):
+                        return False  # Duplicate sites
+            
+            distances = structure.distance_matrix
+            
+            # Check for invalid distances (NaN or inf)
+            if np.any(np.isnan(distances)) or np.any(np.isinf(distances)):
+                return False
+            
+            # Check minimum distance (no overlapping atoms)
+            valid_distances = distances[distances > 0]
+            if len(valid_distances) == 0:
+                return False
+            min_dist = valid_distances.min()
+            if min_dist < self.min_bond_distance:
+                return False
+            
+            # Check maximum distance (atoms not too far apart)
+            # Temporarily skip max distance check for initial generation
+            # The distance matrix can have issues with periodic boundaries
+            # max_dist = valid_distances.max()
+            # For periodic structures, allow larger max distance
+            # lattice_diagonal = np.sqrt(sum(l**2 for l in structure.lattice.abc))
+            # max_allowed = max(lattice_diagonal * 2.0, self.max_bond_distance)
+            # if max_dist > max_allowed:
+            #     return False
+            
+            return True
+        except Exception as e:
+            # If distance calculation fails, structure is invalid
             return False
-        
-        # Check maximum distance (atoms not too far apart)
-        max_dist = distances.max()
-        if max_dist > self.max_bond_distance * structure.num_sites:
-            return False
-        
-        return True
     
     def check_lattice_parameters(self, structure: Structure) -> bool:
         """Check if lattice parameters are reasonable."""

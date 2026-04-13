@@ -3,8 +3,13 @@ Evaluation script for transformer property predictor.
 """
 
 import argparse
+import sys
 import time
 from pathlib import Path
+
+# Add project root to path
+project_root = Path(__file__).parent.parent
+sys.path.insert(0, str(project_root))
 
 import torch
 import numpy as np
@@ -57,6 +62,10 @@ def plot_predictions(predictions, targets, property_name, output_path):
     pred = predictions[property_name].cpu().numpy()
     targ = targets[property_name].cpu().numpy()
     
+    # Flatten arrays to 1D
+    pred = pred.flatten()
+    targ = targ.flatten()
+    
     # Remove invalid values
     valid_mask = ~(np.isnan(pred) | np.isnan(targ))
     pred = pred[valid_mask]
@@ -105,7 +114,7 @@ def main():
     
     # Load checkpoint
     checkpoint_path = Path(args.checkpoint)
-    checkpoint = torch.load(checkpoint_path, map_location=device)
+    checkpoint = torch.load(checkpoint_path, map_location="cpu")
     config = checkpoint["config"]
     
     # Model

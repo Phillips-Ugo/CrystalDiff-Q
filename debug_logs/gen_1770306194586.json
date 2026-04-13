@@ -1,0 +1,13 @@
+{
+  "generation_id": "gen_1770306194586",
+  "target_property": "formation_energy",
+  "target_value": -1.5,
+  "normalized_target": -0.15315473341515687,
+  "num_atoms": 20,
+  "batch_size": 32,
+  "refinement_steps": [],
+  "final_predicted_property": 1.8707058429718018,
+  "final_error": 3.3707058429718018,
+  "success": true,
+  "timestamp": "2026-02-05T09:43:14.586020"
+}

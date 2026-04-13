@@ -51,6 +51,7 @@ models/*/checkpoints/
 
 # Results
 results/*.cif
+results/**/*.cif
 results/*.png
 results/*.html
 

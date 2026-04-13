@@ -167,8 +167,14 @@ python scripts/generate_candidates.py \
 
 # 6. Validate
 python scripts/validation/novelty_check.py \
-    --candidates-metadata results/generated/candidates_metadata.json \
-    --training-metadata data/processed/train_metadata.json
+    --candidates-metadata results/generated_v11_feneg1p0/candidates_metadata.json \
+    --training-metadata data/processed/train_metadata.json \
+    --output results/structural_novelty_v11.json
+
+# Or pass every target folder at once:
+# python scripts/validation/novelty_check.py \
+#   --candidates-metadata results/generated_v11_*/candidates_metadata.json \
+#   ...   (shell expands glob; on Windows list paths explicitly)
 
 # 7. Analyze
 python scripts/analysis/evaluate_discovery.py \

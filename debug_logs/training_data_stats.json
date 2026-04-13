@@ -1,0 +1,18 @@
+{
+  "total_structures": 3821,
+  "mean": -1.293994426727295,
+  "median": -1.1915552616119385,
+  "std": 1.3121694326400757,
+  "min": -5.153567790985107,
+  "max": 4.1422834396362305,
+  "negative_count": 3298,
+  "positive_count": 520,
+  "zero_count": 3,
+  "range_counts": {
+    "very_stable": 1385,
+    "stable": 1146,
+    "moderate": 1070,
+    "unstable": 162,
+    "very_unstable": 57
+  }
+}

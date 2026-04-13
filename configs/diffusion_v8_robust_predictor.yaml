@@ -1,0 +1,26 @@
+# V8: Diffusion training with robust (noisy-trained) predictor -> property loss at ALL timesteps
+
+noise_schedule:
+  schedule_type: cosine
+  num_steps: 1000
+
+model:
+  num_elements: 118
+  dim: 256
+  num_layers: 6
+  max_atoms: 20
+  property_dim: 1
+  use_lattice: true
+  property_embed_dim: 256
+
+training:
+  batch_size: 16
+  num_epochs: 200
+  learning_rate: 1e-4
+  weight_decay: 1e-5
+  use_property_condition: true
+  property_loss_weight: 1.0
+  property_loss_max_t: 200   # Ignored when use_robust_predictor=true (then all t)
+  use_robust_predictor: true  # V8: use predictor fine-tuned on noised coords
+  robust_predictor_path: results/predictor_robust_noisy/best_checkpoint.pt
+  early_stopping_patience: 20

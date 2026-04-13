@@ -1,0 +1,28 @@
+[
+  {
+    "candidate_id": 0,
+    "cif_file": "cif_files\\candidate_000000.cif",
+    "formula": "Ba4 Ga1 O2 F1",
+    "num_atoms": 8,
+    "predictions": {
+      "formation_energy": 1.3972381353378296,
+      "band_gap": 0.04314999654889107
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.8972381353378296
+  },
+  {
+    "candidate_id": 1,
+    "cif_file": "cif_files\\candidate_000001.cif",
+    "formula": "Ba1 Cu1 Br1 O6",
+    "num_atoms": 9,
+    "predictions": {
+      "formation_energy": 1.4551455974578857,
+      "band_gap": 0.054600972682237625
+    },
+    "target_property": "formation_energy",
+    "target_value": -1.5,
+    "error": 2.9551455974578857
+  }
+]

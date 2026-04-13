@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CrystalDiff-Q Benchmark Comparison Report</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+      margin: 40px;
+      color: #222;
+      max-width: 1100px;
+    }
+    h1, h2, h3 { color: #0f2d52; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 16px 0 28px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #cfcfcf;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f3f6fb;
+    }
+    code {
+      background: #f4f4f4;
+      padding: 1px 4px;
+      border-radius: 3px;
+    }
+    .note {
+      background: #f8fbff;
+      border-left: 4px solid #4a7bb7;
+      padding: 12px 14px;
+      margin: 18px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>CrystalDiff-Q Benchmark Comparison Report</h1>
+
+  <h2>Date</h2>
+  <p>2026-03-17</p>
+
+  <h2>Summary</h2>
+  <p>This report compares the original <code>v11</code> baseline, the new improved model, and current public benchmark references.</p>
+
+  <div class="note">
+    <strong>Main result:</strong> the improved model is a major step forward over the original baseline. Its strongest aggregate metrics are <code>MAE = 0.127 eV/atom</code>, <code>RMSE = 0.154 eV/atom</code>, <code>94%</code> within <code>0.3 eV</code>, <code>100%</code> negative formation energy, and <code>99%</code> unique reduced formulas.
+  </div>
+
+  <h2>1. Baseline vs Improved Model</h2>
+  <table>
+    <tr><th>Metric</th><th>V11 Baseline</th><th>Improved Model</th></tr>
+    <tr><td>Targets evaluated</td><td>1</td><td>5</td></tr>
+    <tr><td>Total candidates</td><td>50</td><td>500</td></tr>
+    <tr><td>Mean absolute error</td><td>0.995</td><td>0.127</td></tr>
+    <tr><td>Best error</td><td>0.003</td><td>0.001</td></tr>
+    <tr><td>Negative FE rate</td><td>80%</td><td>100%</td></tr>
+    <tr><td>Success &lt;0.3 eV</td><td>not established globally</td><td>94%</td></tr>
+    <tr><td>Success &lt;0.5 eV</td><td>not established globally</td><td>100%</td></tr>
+    <tr><td>Uniqueness</td><td>not fully benchmarked</td><td>99%</td></tr>
+    <tr><td>Elements per structure</td><td>2-5 (mean 3.1)</td><td>2-5 (mean 3.4)</td></tr>
+    <tr><td>Atoms per structure</td><td>4-19</td><td>4-20 (mean 13.5)</td></tr>
+  </table>
+
+  <h2>2. Improved Model: Per-Target Accuracy</h2>
+  <table>
+    <tr>
+      <th>Target FE</th><th>MAE</th><th>RMSE</th><th>Best Error</th>
+      <th>Negative FE</th><th>&lt;0.1 eV</th><th>&lt;0.3 eV</th><th>&lt;0.5 eV</th>
+    </tr>
+    <tr><td>-3.0</td><td>0.105</td><td>0.122</td><td>0.004</td><td>100%</td><td>50%</td><td>100%</td><td>100%</td></tr>
+    <tr><td>-2.0</td><td>0.192</td><td>0.223</td><td>0.005</td><td>100%</td><td>28%</td><td>79%</td><td>100%</td></tr>
+    <tr><td>-1.5</td><td>0.164</td><td>0.187</td><td>0.002</td><td>100%</td><td>27%</td><td>93%</td><td>100%</td></tr>
+    <tr><td>-1.0</td><td>0.099</td><td>0.113</td><td>0.002</td><td>100%</td><td>49%</td><td>100%</td><td>100%</td></tr>
+    <tr><td>-0.5</td><td>0.073</td><td>0.084</td><td>0.001</td><td>100%</td><td>71%</td><td>100%</td><td>100%</td></tr>
+  </table>
+
+  <h2>3. Comparison To Current Public Benchmarks</h2>
+
+  <h3>Property Prediction Context</h3>
+  <table>
+    <tr><th>Model</th><th>Formation Energy MAE</th><th>Band Gap MAE</th><th>Evaluation Context</th></tr>
+    <tr><td>coGN</td><td>0.0170</td><td>0.1559</td><td>official Matbench</td></tr>
+    <tr><td>coNGN</td><td>0.0178</td><td>0.1697</td><td>official Matbench</td></tr>
+    <tr><td>ALIGNN</td><td>0.0215</td><td>0.1861</td><td>official Matbench</td></tr>
+    <tr><td>MEGNet</td><td>0.0252</td><td>0.1934</td><td>official Matbench</td></tr>
+    <tr><td>CGCNN</td><td>0.0337</td><td>0.2972</td><td>official Matbench</td></tr>
+    <tr><td>CrystalDiff-Q predictor</td><td>0.131</td><td>0.051</td><td>internal dataset</td></tr>
+  </table>
+
+  <div class="note">
+    <strong>Interpretation:</strong> CrystalDiff-Q is not benchmark-leading on official formation-energy prediction, but it remains useful because it is fast and serves as an effective conditioning model for generation. The band-gap result is numerically strong, but it is not directly comparable to official Matbench numbers because the dataset and protocol differ.
+  </div>
+
+  <h3>Generation References</h3>
+  <table>
+    <tr><th>Model</th><th>Publicly Reported Result</th><th>Task Type</th><th>Directly Comparable?</th></tr>
+    <tr><td>deCIFer</td><td>94% match rate</td><td>PXRD-conditioned CSP</td><td>No</td></tr>
+    <tr><td>XtalNet</td><td>90.2% top-10 match on hMOF-100</td><td>PXRD-conditioned CSP on MOFs</td><td>No</td></tr>
+    <tr><td>PXRDGen</td><td>82% one-sample, 96% 20-sample match rate</td><td>PXRD-based crystal determination</td><td>No</td></tr>
+    <tr><td>CrystalDiff-Q improved model</td><td>0.127 MAE, 94% within 0.3 eV, 99% unique</td><td>property-guided generation</td><td>Internal task</td></tr>
+  </table>
+
+  <h2>4. Notes</h2>
+  <ul>
+    <li>The improved model is a substantial advance over the original baseline.</li>
+    <li>It is strong on the internal property-guided generation task.</li>
+    <li>It should still be presented as an internal result rather than a direct external leaderboard result.</li>
+    <li>Chemical plausibility should still be reviewed for unusual species such as Ac-containing candidates.</li>
+  </ul>
+
+  <h2>5. Short Takeaway</h2>
+  <p>
+    The original CrystalDiff-Q <code>v11</code> baseline showed that conditional crystal generation was feasible, but its average control quality was not yet strong enough for a final result. The improved model now delivers strong multi-target conditional generation with <code>0.127 eV/atom</code> aggregate MAE, <code>94%</code> of candidates within <code>0.3 eV</code> of target, <code>100%</code> negative formation energy, and <code>99%</code> uniqueness across <code>500</code> candidates. This is a substantial improvement and a strong internal benchmark result, though it should still be presented as internal property-guided generation rather than a direct external leaderboard result.
+  </p>
+
+  <h2>6. Assessment</h2>
+  <table>
+    <tr><th>Category</th><th>V11 Baseline</th><th>Improved Model</th></tr>
+    <tr><td>Proof of concept</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Strong best-case hits</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Strong average control</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Multi-target control</td><td>No</td><td>Yes</td></tr>
+    <tr><td>High stable fraction</td><td>Good</td><td>Excellent</td></tr>
+    <tr><td>High uniqueness</td><td>Not established</td><td>Excellent</td></tr>
+    <tr><td>Shareable summary</td><td>Moderate</td><td>Strong</td></tr>
+    <tr><td>Publication readiness</td><td>Baseline only</td><td>Promising, close to paper-ready</td></tr>
+  </table>
+</body>
+</html>
